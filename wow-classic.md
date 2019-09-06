@@ -23,3 +23,5 @@ Dire Maul (55-60)
 Scholomance (58-60)
 Stratholme (58-60)
 ```
+
+WC https://classic.wowhead.com/guides/wailing-caverns-classic-dungeon
