@@ -11,7 +11,7 @@ SM - Scarlet Monastery (26-45)
   SM arm
   SM CATH
   SMLIB
-Razorfen Downs (40-50)
+RFD - Razorfen Downs (40-50)
 Uldaman (35-45)
 Zul'Farrak (44-54)
 Maraudon (46-55)
