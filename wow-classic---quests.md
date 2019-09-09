@@ -1,16 +1,16 @@
 ### SFK - Shadowfang Keep (20 - 30)
-  - [v] Arugal Must Die
-  - [v] Deathstalkers in Shadowfang
-  - [v] The Book of Ur
+  [v] Arugal Must Die
+  [v] Deathstalkers in Shadowfang
+  [v] The Book of Ur
 
 ### BFD - Blackfathom Deeps (20 - 30)
-  - [ ] Allegiance to the Old Gods
+  [ ] Allegiance to the Old Gods
     * ! starts and ends Je'neu Sancrea in Ashenvale.
-  - [v] Amongst the Ruins
-  - [v] The Essence of Aku'Mai
-  - [ ] Baron Aquanis
+  [v] Amongst the Ruins
+  [v] The Essence of Aku'Mai
+  [ ] Baron Aquanis
     * ! starts in Blackfathom Deeps and ends in Ashenvale.
-  - [ ] Blackfathom Villainy
+  [ ] Blackfathom Villainy
     * ! starts in Blackfathom Deeps and ends in Thunder Bluff.
 
 ### Warlock
