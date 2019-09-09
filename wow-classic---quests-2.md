@@ -1,1 +1,2 @@
-Warsong Saw Blades
+* Warsong Saw Blades
+  - Deadly Blunderbuss
