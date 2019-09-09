@@ -1,3 +1,6 @@
 - Strider Stew
   - Strider Meat 1
   - Shiny Red Apple 1
+- Boiled Clams
+  - Clam Meat
+  - Refreshing Spring Water
