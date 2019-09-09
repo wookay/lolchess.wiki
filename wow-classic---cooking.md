@@ -1,0 +1,3 @@
+- Strider Stew
+  - Strider Meat 1
+  - Shiny Red Apple 1
