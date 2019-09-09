@@ -1,7 +1,7 @@
 ### SFK - Shadowfang Keep (20 - 30)
-  * [v] Arugal Must Die
-  [v] Deathstalkers in Shadowfang
-  [v] The Book of Ur
+ [v] Arugal Must Die
+ [v] Deathstalkers in Shadowfang
+ [v] The Book of Ur
 
 ### BFD - Blackfathom Deeps (20 - 30)
   [ ] Allegiance to the Old Gods
