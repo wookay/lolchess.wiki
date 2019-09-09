@@ -1,5 +1,5 @@
 ### SFK - Shadowfang Keep (20 - 30)
- [v] Arugal Must Die
+  - [v] Arugal Must Die
  [v] Deathstalkers in Shadowfang
  [v] The Book of Ur
 
