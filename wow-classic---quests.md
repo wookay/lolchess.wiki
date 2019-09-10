@@ -1,7 +1,7 @@
 ### SFK - Shadowfang Keep (20 - 30)
-  * [ ] Arugal Must Die
-  * [ ] Deathstalkers in Shadowfang
-  * [ ] The Book of Ur
+  * [x] Arugal Must Die
+  * [x] Deathstalkers in Shadowfang
+  * [x] The Book of Ur
 
 ### BFD - Blackfathom Deeps (20 - 30)
   * `!` Allegiance to the Old Gods
@@ -15,8 +15,8 @@
 
 ### Warlock
   * [ ] The Orb of Soran'ruk
-    - SFK - for the large fragment
-    - BFD - for the 3 smaller fragments
+    - [x] SFK - for the large fragment
+    - [ ] BFD - for the 3 smaller fragments
 
 ### Thunder Bluff
   * [ ] The Sacred Flame
