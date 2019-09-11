@@ -1,11 +1,20 @@
 ### RFK - Razorfen Kraul (30-40)
   * [ ] Blueleaf Tubers
+    - In Razorfen Kraul, use the `Crate with Holes` to summon a Snufflenose Gopher, and use the `Command Stick` on the gopher to make it search for Tubers.
+    - Bring 6 Blueleaf Tubers, the Snufflenose Command Stick and the Crate with Holes to Mebok Mizzyrix in Ratchet.
   * `!` Willix the Importer
     - Escort Willix the Importer out of Razorfen Kraul.
   * [ ] A Vengeful Fate
     - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
   * `!` Going, Going, Guano!
+    - Requires level 30
     - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
+
+### Gnomeregan (24-34)
+  * [ ] Rig Wars
+    - (requires level 25) can be picked up from Nogg in Orgrimmar. The  Thermaplugg's Safe Combination drops from Mekgineer Thermaplugg, and the  Rig Blueprints is contained in Thermaplugg's Safe, located on the north side of the Tinkers' Court. Notable Loot:  Civinad Robes,  Triprunner Dungarees,  Dual Reinforced Leggings
+  * [ ] Chief Engineer Scooty
+    - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
 
 ### RFD - Razorfen Downs (40-50)
   * `!` Bring the End
