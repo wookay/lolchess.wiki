@@ -1,8 +1,3 @@
-### SFK - Shadowfang Keep (20 - 30)
-  * [x] Arugal Must Die
-  * [x] Deathstalkers in Shadowfang
-  * [x] The Book of Ur
-
 ### BFD - Blackfathom Deeps (20 - 30)
   * [ ] Allegiance to the Old Gods
     - Lorgus Jett slain: 0/1
@@ -25,11 +20,6 @@
   * `!` Going, Going, Guano!
     - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
 
-### Warlock
-  * [x] The Orb of Soran'ruk
-    - [x] SFK - for the large fragment
-    - [x] BFD - for the 3 smaller fragments
-
 ### Thunder Bluff
   * [ ] The Sacred Flame
     - Cloven Hoof: 0/1
@@ -38,3 +28,13 @@
   * [ ] Steelsnap
     - Steelsnap's Rib: 0/1
     * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
+
+### Warlock
+  * [x] The Orb of Soran'ruk
+    - [x] SFK - for the large fragment
+    - [x] BFD - for the 3 smaller fragments
+
+### SFK - Shadowfang Keep (20 - 30)
+  * [x] Arugal Must Die
+  * [x] Deathstalkers in Shadowfang
+  * [x] The Book of Ur
