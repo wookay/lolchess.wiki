@@ -26,6 +26,9 @@
   * `!` A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
+### Undercity
+  * [ ] To Steal From Thieves
+
 ### Thunder Bluff
   * [ ] Frostmaw
   * [x] The Sacred Flame
