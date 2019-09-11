@@ -1,16 +1,3 @@
-### BFD - Blackfathom Deeps (20 - 30)
-  * [ ] Allegiance to the Old Gods
-    - Lorgus Jett slain: 0/1
-    - starts and ends Je'neu Sancrea in Ashenvale.
-  * [ ] Amongst the Ruins
-    - Fathom Core: 0/1
-  * [x] The Essence of Aku'Mai
-    - Sapphire of Aku'Mai: 0/20
-  * [x] Baron Aquanis
-    - starts in Blackfathom Deeps and ends in Ashenvale.
-  * [x] Blackfathom Villainy
-    - starts in Blackfathom Deeps and ends in Thunder Bluff.
-
 ### RFK - Razorfen Kraul (30-40)
   * [ ] Blueleaf Tubers
   * `!` Willix the Importer
@@ -33,6 +20,19 @@
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
+
+### BFD - Blackfathom Deeps (20 - 30)
+  * [x] Allegiance to the Old Gods
+    - Lorgus Jett slain: 0/1
+    - starts and ends Je'neu Sancrea in Ashenvale.
+  * [x] Amongst the Ruins
+    - Fathom Core: 0/1
+  * [x] The Essence of Aku'Mai
+    - Sapphire of Aku'Mai: 0/20
+  * [x] Baron Aquanis
+    - starts in Blackfathom Deeps and ends in Ashenvale.
+  * [x] Blackfathom Villainy
+    - starts in Blackfathom Deeps and ends in Thunder Bluff.
 
 ### SFK - Shadowfang Keep (20 - 30)
   * [x] Arugal Must Die
