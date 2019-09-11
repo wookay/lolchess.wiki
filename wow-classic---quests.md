@@ -23,7 +23,9 @@
 
 ### Thunder Bluff
   * [ ] The Sacred Flame
+    - Cloven Hoof: 0/1
     * https://classic.wowhead.com/quest=1196/the-sacred-flame
       You can get to the Thousand Needles by taking the Great Lift at the southern edge of the Barrens.
   * [ ] Steelsnap
+    - Steelsnap's Rib: 0/1
     * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
