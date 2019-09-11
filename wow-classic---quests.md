@@ -5,9 +5,12 @@
 
 ### BFD - Blackfathom Deeps (20 - 30)
   * [ ] Allegiance to the Old Gods
+    - Lorgus Jett slain: 0/1
     - starts and ends Je'neu Sancrea in Ashenvale.
   * [ ] Amongst the Ruins
+    - Fathom Core: 0/1
   * [ ] The Essence of Aku'Mai
+    - Sapphire of Aku'Mai: 0/20
   * [x] Baron Aquanis
     - starts in Blackfathom Deeps and ends in Ashenvale.
   * [x] Blackfathom Villainy
