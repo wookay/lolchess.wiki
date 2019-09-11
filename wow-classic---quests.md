@@ -16,6 +16,9 @@
   * [x] Blackfathom Villainy
     - starts in Blackfathom Deeps and ends in Thunder Bluff.
 
+# RFK - Razorfen Kraul (30-40)
+  * [ ] Blueleaf Tubers
+
 ### Warlock
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
