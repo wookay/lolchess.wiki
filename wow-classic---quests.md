@@ -18,6 +18,7 @@
 
 ### RFD - Razorfen Downs (40-50)
   * `!` Bring the End
+    - Requires level 37
     - quest starts and ends in Undercity and has objectives in Razorfen Downs.
   * [ ] An Unholy Alliance
   * `!` Extinguishing the Idol
