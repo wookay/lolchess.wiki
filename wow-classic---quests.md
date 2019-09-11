@@ -4,19 +4,19 @@
   * [x] The Book of Ur
 
 ### BFD - Blackfathom Deeps (20 - 30)
-  * `!` Allegiance to the Old Gods
+  * [ ] Allegiance to the Old Gods
     - starts and ends Je'neu Sancrea in Ashenvale.
   * [ ] Amongst the Ruins
   * [ ] The Essence of Aku'Mai
-  * `!` Baron Aquanis
+  * [x] Baron Aquanis
     - starts in Blackfathom Deeps and ends in Ashenvale.
-  * `!` Blackfathom Villainy
+  * [x] Blackfathom Villainy
     - starts in Blackfathom Deeps and ends in Thunder Bluff.
 
 ### Warlock
-  * [ ] The Orb of Soran'ruk
+  * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
-    - [ ] BFD - for the 3 smaller fragments
+    - [x] BFD - for the 3 smaller fragments
 
 ### Thunder Bluff
   * [ ] The Sacred Flame
