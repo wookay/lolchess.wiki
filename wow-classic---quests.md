@@ -2,10 +2,19 @@
   * [ ] Blueleaf Tubers
   * `!` Willix the Importer
     - Escort Willix the Importer out of Razorfen Kraul.
-  * `!` A Vengeful Fate
+  * [ ] A Vengeful Fate
     - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
   * `!` Going, Going, Guano!
     - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
+
+### RFD - Razorfen Downs (40-50)
+  * `!` Bring the End
+    - quest starts and ends in Undercity and has objectives in Razorfen Downs.
+  * [ ] An Unholy Alliance
+  * `!` Extinguishing the Idol
+    - Escort Belnistrasz to the Quilboar's idol in Razorfen Downs.
+  * `!` A Host of Evil
+    - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
 ### Thunder Bluff
   * [ ] The Sacred Flame
