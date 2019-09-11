@@ -4,7 +4,7 @@
     - starts and ends Je'neu Sancrea in Ashenvale.
   * [ ] Amongst the Ruins
     - Fathom Core: 0/1
-  * [ ] The Essence of Aku'Mai
+  * [x] The Essence of Aku'Mai
     - Sapphire of Aku'Mai: 0/20
   * [x] Baron Aquanis
     - starts in Blackfathom Deeps and ends in Ashenvale.
