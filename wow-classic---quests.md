@@ -16,8 +16,14 @@
   * [x] Blackfathom Villainy
     - starts in Blackfathom Deeps and ends in Thunder Bluff.
 
-# RFK - Razorfen Kraul (30-40)
+### RFK - Razorfen Kraul (30-40)
   * [ ] Blueleaf Tubers
+  * `!` Willix the Importer
+    - Escort Willix the Importer out of Razorfen Kraul.
+  * `!` A Vengeful Fate
+    - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
+  * `!` Going, Going, Guano!
+    - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
 
 ### Warlock
   * [x] The Orb of Soran'ruk
