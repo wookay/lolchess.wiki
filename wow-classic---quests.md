@@ -28,9 +28,11 @@
 
 ### Undercity
   * [ ] To Steal From Thieves
+    - Locations: Arathi Highlands
 
 ### Thunder Bluff
   * [ ] Frostmaw
+    - Locations: Alterac Mountains
   * [x] The Sacred Flame
     - Cloven Hoof: 0/1
     * https://classic.wowhead.com/quest=1196/the-sacred-flame
