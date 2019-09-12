@@ -45,6 +45,8 @@
 ### Warlock
   * [ ] Tome of the Cabal
       - Locations: Undercity
+      - Moldy Tome: 0/1 (South Shore)
+      - Tattered Manuscript: 0/1 (Thousand Needles)
     * [x] Seeking Strahad
       - Locations: Ratchet
   * [x] The Orb of Soran'ruk
