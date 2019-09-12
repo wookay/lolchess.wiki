@@ -42,8 +42,10 @@
     * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
 
 ### Warlock
-  * [ ] Seeking Strahad
-    - Locations: Ratchet
+  * [ ] Tome of the Cabal
+      - Locations: Undercity
+    * [x] Seeking Strahad
+      - Locations: Ratchet
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
