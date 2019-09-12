@@ -1,3 +1,6 @@
+* Pattern: Thick Murloc Armor
+  - buy: 5 silver 85 copper
+
 * Pattern: Dark Silk Shirt
   - buy: 9 silver 90 copper
 
