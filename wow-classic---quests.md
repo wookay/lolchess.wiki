@@ -48,6 +48,10 @@
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
 
+### Hillsbrad Foothills
+  * Elixir of Agony
+    - bring `Mudsnout Mixture`
+
 ### BFD - Blackfathom Deeps (20 - 30)
   * [x] Allegiance to the Old Gods
     - Lorgus Jett slain: 0/1
