@@ -6,7 +6,7 @@
     - Escort Willix the Importer out of Razorfen Kraul.
   * [ ] A Vengeful Fate
     - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
-  * `!` Going, Going, Guano!
+  * [ ] Going, Going, Guano!
     - Requires level 30
     - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
 
@@ -42,6 +42,8 @@
     * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
 
 ### Warlock
+  * [ ] Seeking Strahad
+    - ratchet
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
