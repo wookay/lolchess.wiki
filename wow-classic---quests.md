@@ -64,7 +64,8 @@
 ### Desolace
   * [ ] Hunting in Stranglethorn
     - bring 🦴 `Roon's Kodo Horn`
-  * [ ] The Kolkar of Desolace
+    - Location: Stranglethorn Vale
+  * [x] The Kolkar of Desolace
 
 ### Hillsbrad Foothills
   * [ ] Elixir of Agony
