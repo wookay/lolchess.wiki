@@ -1,3 +1,10 @@
+* Pattern: Dark Silk Shirt
+  - buy: 9 silver 90 copper
+
+* Pattern: Blue Overalls
+  - buy: 3 silver 60 copper
+
 * Pattern: Barbaric Leggings
   - buy: 6 silver 50 copper
+  - sold: 20 silver
 
