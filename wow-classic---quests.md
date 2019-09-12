@@ -49,12 +49,14 @@
     - [x] BFD - for the 3 smaller fragments
 
 ### Orgrimmar
-  * Alliance Relations
+  * [ ] Alliance Relations
     - Locations: Desolace
 
 ### Hillsbrad Foothills
-  * Elixir of Agony
+  * [ ] Elixir of Agony
     - bring 🦴 `Mudsnout Mixture`
+
+***
 
 ### BFD - Blackfathom Deeps (20 - 30)
   * [x] Allegiance to the Old Gods
