@@ -48,6 +48,10 @@
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
 
+### Orgrimmar
+  * Alliance Relations
+    - Locations: Desolace
+
 ### Hillsbrad Foothills
   * Elixir of Agony
     - bring 🦴 `Mudsnout Mixture`
