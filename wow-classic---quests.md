@@ -43,7 +43,7 @@
 
 ### Warlock
   * [ ] Seeking Strahad
-    - Ratchet
+    - Locations: Ratchet
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
