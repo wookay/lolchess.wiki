@@ -33,6 +33,7 @@
 ### Thunder Bluff
   * [ ] Frostmaw
     - Locations: Alterac Mountains
+    - 🦴 `Kodo Skin Scroll`
   * [x] The Sacred Flame
     - Cloven Hoof: 0/1
     * https://classic.wowhead.com/quest=1196/the-sacred-flame
