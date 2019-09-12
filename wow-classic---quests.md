@@ -48,6 +48,11 @@
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
 
+### Seasonal
+  * [ ] Honoring a Hero
+    - Start & End: Javnir Nashak
+    - For this quest, Horde players are given  Grom's Tribute and sent to Grom's Monument in the Demon Fall Canyon of Ashenvale (83, 79) to offer gifts in tribute to the memory of Grom Hellscream. Upon returning the quest, players will receive  The Horde's Hellscream, a book with a written tribute to the fallen hero.
+
 ### Orgrimmar
   * [ ] Alliance Relations
     - Locations: Desolace
