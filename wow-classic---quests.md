@@ -70,6 +70,7 @@
 ### Hillsbrad Foothills
   * [ ] Elixir of Agony
     - bring 🦴 `Mudsnout Mixture`
+    - buy `Strong Troll's Blood Potion`: 0/1
 
 ***
 
