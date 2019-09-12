@@ -1,6 +1,6 @@
 ### RFK - Razorfen Kraul (30-40)
   * [ ] Blueleaf Tubers
-    - In Razorfen Kraul, use the `Crate with Holes` to summon a Snufflenose Gopher, and use the `Command Stick` on the gopher to make it search for Tubers.
+    - In Razorfen Kraul, use the 🦴 `Crate with Holes` to summon a Snufflenose Gopher, and use the 🦴 `Command Stick` on the gopher to make it search for Tubers.
     - Bring 6 Blueleaf Tubers, the Snufflenose Command Stick and the Crate with Holes to Mebok Mizzyrix in Ratchet.
   * `!` Willix the Importer
     - Escort Willix the Importer out of Razorfen Kraul.
@@ -43,14 +43,14 @@
 
 ### Warlock
   * [ ] Seeking Strahad
-    - ratchet
+    - Ratchet
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
 
 ### Hillsbrad Foothills
   * Elixir of Agony
-    - bring `Mudsnout Mixture`
+    - bring 🦴 `Mudsnout Mixture`
 
 ### BFD - Blackfathom Deeps (20 - 30)
   * [x] Allegiance to the Old Gods
