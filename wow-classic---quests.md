@@ -1,7 +1,7 @@
 ### RFK - Razorfen Kraul (30-40)
   * [ ] Blueleaf Tubers
     - In Razorfen Kraul, use the 🦴 `Crate with Holes` to summon a Snufflenose Gopher, and use the 🦴 `Command Stick` on the gopher to make it search for Tubers.
-    - Bring 6 Blueleaf Tubers, the Snufflenose Command Stick and the Crate with Holes to Mebok Mizzyrix in Ratchet.
+    - Bring 6 `Blueleaf Tubers`, the Snufflenose Command Stick and the Crate with Holes to Mebok Mizzyrix in Ratchet.
   * `!` Willix the Importer
     - Escort Willix the Importer out of Razorfen Kraul.
   * [ ] A Vengeful Fate
