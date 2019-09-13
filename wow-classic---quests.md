@@ -11,9 +11,10 @@
     - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
 
 ### Gnomeregan (24-34)
+  * 🍎 `Goblin Transponder`
   * [ ] Rig Wars
     - (requires level 25) can be picked up from Nogg in Orgrimmar. The  Thermaplugg's Safe Combination drops from Mekgineer Thermaplugg, and the  Rig Blueprints is contained in Thermaplugg's Safe, located on the north side of the Tinkers' Court. Notable Loot:  Civinad Robes,  Triprunner Dungarees,  Dual Reinforced Leggings
-  * [ ] Chief Engineer Scooty
+  * [x] Chief Engineer Scooty
     - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
 
 ### SM - Scarlet Monastery
