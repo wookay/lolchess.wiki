@@ -18,10 +18,7 @@
     - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
 
 ### SM - Scarlet Monastery
-  * Graveyard (26+)
-  * Library (29+)
-  * Armory (32+)
-  * Cathedral (35+)
+  * Graveyard (26+), Library (29+), Armory (32+), Cathedral (35+)
   * `!` Into The Scarlet Monastery
     - Horde quest to defeat bosses in multiple wings, rewards  Sword of Omen,  Prophetic Cane, or  Dragon's Blood Necklace. Requires level 33, starts from Varimathras in Undercity.
   * `!` Vorrel's Revenge
