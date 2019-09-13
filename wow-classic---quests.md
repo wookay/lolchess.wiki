@@ -6,7 +6,7 @@
     - Escort Willix the Importer out of Razorfen Kraul.
   * [ ] A Vengeful Fate
     - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
-  * [ ] Going, Going, Guano!
+  * [x] Going, Going, Guano!
     - Requires level 30
     - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
 
