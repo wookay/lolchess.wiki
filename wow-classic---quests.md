@@ -16,6 +16,9 @@
   * [ ] Chief Engineer Scooty
     - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
 
+### SM - Scarlet Monastery
+  * [ ] Hearts of Zeal
+
 ### RFD - Razorfen Downs (40-50)
   * `!` Bring the End
     - Requires level 37
