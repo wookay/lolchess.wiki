@@ -51,8 +51,10 @@
       - [x] Tattered Manuscript: 0/1 (Thousand Needles)
     * [x] Seeking Strahad
       - Locations: Ratchet
-  * [ ] In Search of Menara Voidrender
-      - Locations: Barrens
+  * Components for the Enchanted Gold Bloodrobe
+    - buy `Robes of Arcana`: 0/1
+    * [x] In Search of Menara Voidrender
+        - Locations: Barrens
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
