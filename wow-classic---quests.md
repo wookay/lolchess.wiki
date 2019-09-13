@@ -43,7 +43,7 @@
     * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
 
 ### Warlock
-  * [x] Tome of the Cabal
+  * [ ] Tome of the Cabal
       - Locations: Undercity
       - [ ] Rod of Channeling: 0/3
         - Locations: on orcs of the Dragonmaw Clan in the Wetlands
