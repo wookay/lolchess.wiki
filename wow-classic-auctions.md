@@ -1,4 +1,4 @@
-### Recipes
+### Cooking
 
 * Recipe: Roast Raptor
   - buy: 50 silver
