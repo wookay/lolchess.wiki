@@ -84,6 +84,10 @@
   * [ ] Alliance Relations
     - Locations: Desolace
 
+### Thousand Needles
+  * [ ] SM - Test of Lore
+  * [ ] Family Tree
+
 ***
 
 ### Desolace
