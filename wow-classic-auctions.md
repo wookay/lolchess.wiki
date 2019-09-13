@@ -1,3 +1,16 @@
+### Recipes
+
+* Recipe: Roast Raptor
+  - buy: 50 silver
+
+* Recipe: Jungle Stew
+  - buy: 30 silver
+
+* Recipe: Curiously Tasty Omelet
+  - buy: 16 silver
+
+### Patterns
+
 * Pattern: Crimson Silk Cloak
   - buy: 12 silver
 
