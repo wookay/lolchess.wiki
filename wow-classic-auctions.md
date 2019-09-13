@@ -9,7 +9,12 @@
 * Recipe: Curiously Tasty Omelet
   - buy: 16 silver
 
-### Patterns
+### Leatherworking
+
+* Pattern: Earthen Leather Shoulders
+  - buy: 20 silver
+
+### Tailoring
 
 * Pattern: Crimson Silk Cloak
   - buy: 12 silver
@@ -27,6 +32,10 @@
   - buy: 3 silver 60 copper
 
 * Pattern: Barbaric Leggings
-  - buy: 6 silver 50 copper
+  - buy: 6 silver 50 copper`
   - sold: 20 silver
 
+### Engineering
+
+* Schematic: Goblin Jumper Cables   *Sell expensive*
+  - buy: 20 silver
