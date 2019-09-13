@@ -43,12 +43,16 @@
     * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
 
 ### Warlock
-  * [ ] Tome of the Cabal
+  * [x] Tome of the Cabal
       - Locations: Undercity
-      - Moldy Tome: 0/1 (South Shore)
-      - Tattered Manuscript: 0/1 (Thousand Needles)
+      - [ ] Rod of Channeling: 0/3
+        - Locations: on orcs of the Dragonmaw Clan in the Wetlands
+      - [x] Moldy Tome: 0/1 (South Shore)
+      - [x] Tattered Manuscript: 0/1 (Thousand Needles)
     * [x] Seeking Strahad
       - Locations: Ratchet
+  * [ ] In Search of Menara Voidrender
+      - Locations: Barrens
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
@@ -70,7 +74,7 @@
   * [x] The Kolkar of Desolace
 
 ### Hillsbrad Foothills
-  * [ ] Elixir of Agony
+  * [x] Elixir of Agony
     - bring 🦴 `Mudsnout Mixture`
     - buy `Strong Troll's Blood Potion`: 0/1
 
