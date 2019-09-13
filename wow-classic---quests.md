@@ -69,13 +69,13 @@
   * [ ] Alliance Relations
     - Locations: Desolace
 
+***
+
 ### Desolace
-  * [ ] Hunting in Stranglethorn
-    - bring 🍎 `Roon's Kodo Horn`
+  * [x] Hunting in Stranglethorn
+    - bring `Roon's Kodo Horn`
     - Location: Stranglethorn Vale
   * [x] The Kolkar of Desolace
-
-***
 
 ### Hillsbrad Foothills
   * [x] Elixir of Agony
