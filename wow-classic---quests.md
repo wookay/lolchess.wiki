@@ -47,7 +47,8 @@
 
 ### Warlock
   * [ ] Components for the Enchanted Gold Bloodrobe
-    - buy `Robes of Arcana`: 0/1
+    - [ ] buy `Gold Bar`: 0/1
+    - [x] buy `Robes of Arcana`: 0/1
   * The Binaing
     * [x] Tome of the Cabal
         - Locations: Undercity
@@ -73,12 +74,12 @@
     - Location: Stranglethorn Vale
   * [x] The Kolkar of Desolace
 
+***
+
 ### Hillsbrad Foothills
   * [x] Elixir of Agony
     - bring 🦴 `Mudsnout Mixture`
     - buy `Strong Troll's Blood Potion`: 0/1
-
-***
 
 ### BFD - Blackfathom Deeps (20 - 30)
   * [x] Allegiance to the Old Gods
