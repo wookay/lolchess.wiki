@@ -57,7 +57,9 @@
 
 ### Warlock
   * [ ] Components for the Enchanted Gold Bloodrobe
-    - [ ] buy `Gold Bar`: 0/1
+    - Vial of Hatefury Blood: 0/10
+    - Lesser Infernal Stone: 0/1
+    - [x] buy `Gold Bar`: 0/1
     - [x] buy `Robes of Arcana`: 0/1
   * The Binaing
     * [x] Tome of the Cabal
