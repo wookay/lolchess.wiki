@@ -28,7 +28,7 @@
     - This Horde quest takes you to Scarlet Monastery graveyard, rewarding  Mantle of Woe or  Grimsteel Cape and  Vorrel's Boots. Requires level 25, and starts from Vorrel Sengutz inside the Graveyard.
   * `!` Compendium of the Fallen
     - This Horde quest objective is `to loot a book` in Scarlet Monastery library's Athenaeum, rewarding  Vile Protector,  Forcestone Buckler or  Omega Orb. Requires level 29 and starts from Sage Truthseeker in Thunder Bluff. This quest is not available to the Undead race.
-  * [ ] Test of Lore
+  * `!` Test of Lore
     - This Horde quest is part of a long series which ultimately rewards  Windstorm Hammer or  Dancing Flame. It requires level 25, and the first quest in the chain starts from Dorn Plainstalker in Thousand Needles.
   * [ ] Hearts of Zeal
     - Horde quest from Master Apothecary Faranell in Undercity to collect 20  Heart of Zeal from mobs outside the instances.
