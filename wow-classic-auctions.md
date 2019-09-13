@@ -2,6 +2,7 @@
 
 * Recipe: Roast Raptor
   - buy: 50 silver
+  - sold: 59 silver 48 copper
 
 * Recipe: Jungle Stew
   - buy: 30 silver
