@@ -1,3 +1,9 @@
+* Pattern: Crimson Silk Cloak
+  - buy: 12 silver
+
+* Pattern: Enchanter's Cowl
+  - buy: 10 silver
+
 * Pattern: Thick Murloc Armor
   - buy: 5 silver 85 copper
 
