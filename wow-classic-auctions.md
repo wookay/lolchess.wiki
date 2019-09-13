@@ -22,6 +22,7 @@
 
 * Pattern: Crimson Silk Cloak
   - buy: 12 silver
+  - sold: 13 silver 43 copper
 
 * Pattern: Enchanter's Cowl
   - buy: 10 silver
