@@ -6,14 +6,17 @@
 
 * Recipe: Jungle Stew
   - buy: 30 silver
+  - sold: 39 silver 48 copper
 
 * Recipe: Curiously Tasty Omelet
   - buy: 16 silver
+  - sold: 29 silver 30 copper
 
 ### Leatherworking
 
 * Pattern: Earthen Leather Shoulders
   - buy: 20 silver
+  - sold: 29 silver 50 copper
 
 ### Tailoring
 
