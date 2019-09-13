@@ -37,5 +37,5 @@
 
 ### Engineering
 
-* Schematic: Goblin Jumper Cables   **Sell expensive**
+* **Sell expensive**   Schematic: Goblin Jumper Cables  
   - buy: 20 silver
