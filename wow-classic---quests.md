@@ -35,14 +35,15 @@
 
 ### Uldaman
   * [ ] Reclaimed Treasures
+    - 43 level
 
 ### Undercity
   * [ ] To Steal From Thieves
-    - Locations: Arathi Highlands
+    - Locations: Arathi Highlands, 36 level
 
 ### Thunder Bluff
   * [ ] Frostmaw
-    - Locations: Alterac Mountains
+    - Locations: Alterac Mountains, 37 level
     - 🍎 `Kodo Skin Scroll`
   * [x] The Sacred Flame
     - Cloven Hoof: 0/1
