@@ -20,6 +20,9 @@
 
 ### Tailoring
 
+* Pattern: Red Woolen Bag
+  - buy: 5 silver
+
 * Pattern: Crimson Silk Cloak
   - buy: 12 silver
   - sold: 13 silver 43 copper
@@ -49,3 +52,8 @@
 
 * Plans: Solid Iron Maul
   - buy: 30 silver
+
+### Enchanting
+
+* Formula: Enchant Boots - Minor Agility
+  - buy: 10 silver
