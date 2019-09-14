@@ -54,6 +54,7 @@
 
 ### Warlock
   * [ ] Components for the Enchanted Gold Bloodrobe
+    * 37 level, northeast of Desolace
     - Vial of Hatefury Blood: 0/10
     - Lesser Infernal Stone: 0/1
     - [x] buy `Gold Bar`: 0/1
