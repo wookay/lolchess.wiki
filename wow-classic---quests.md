@@ -1,14 +1,4 @@
-### RFK - Razorfen Kraul (30-40)
-  * [ ] Blueleaf Tubers
-    - In Razorfen Kraul, use the 🍎 `Crate with Holes` to summon a Snufflenose Gopher, and use the 🍎 `Command Stick` on the gopher to make it search for Tubers.
-    - Bring 6 `Blueleaf Tubers`, the Snufflenose Command Stick and the Crate with Holes to Mebok Mizzyrix in Ratchet.
-  * `!` Willix the Importer
-    - Escort Willix the Importer out of Razorfen Kraul.
-  * [x] A Vengeful Fate
-    - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
-  * [x] Going, Going, Guano!
-    - Requires level 30
-    - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
+
 
 ### SM - Scarlet Monastery
   * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
@@ -76,6 +66,18 @@
     - [x] BFD - for the 3 smaller fragments
 
 ***
+
+### RFK - Razorfen Kraul (30-40)
+  * ~~Blueleaf Tubers~~
+    - In Razorfen Kraul, use the 🍎 `Crate with Holes` to summon a Snufflenose Gopher, and use the 🍎 `Command Stick` on the gopher to make it search for Tubers.
+    - Bring 6 `Blueleaf Tubers`, the Snufflenose Command Stick and the Crate with Holes to Mebok Mizzyrix in Ratchet.
+  * `!` Willix the Importer
+    - Escort Willix the Importer out of Razorfen Kraul.
+  * [x] A Vengeful Fate
+    - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
+  * [x] Going, Going, Guano!
+    - Requires level 30
+    - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
 
 ### Thousand Needles
   * [x] SM - Test of Lore
