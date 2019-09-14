@@ -33,6 +33,9 @@
   * `!` A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
+### Uldaman
+  * [ ] Reclaimed Treasures
+
 ### Undercity
   * [ ] To Steal From Thieves
     - Locations: Arathi Highlands
