@@ -75,15 +75,11 @@
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
 
-### Orgrimmar
-  * [ ] Alliance Relations
-    - Locations: Desolace
+***
 
 ### Thousand Needles
   * [x] SM - Test of Lore
-  * [ ] Family Tree
-
-***
+  * [x] Family Tree
 
 ### Gnomeregan (24-34)
   * 🍎 `Goblin Transponder`
