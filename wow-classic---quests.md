@@ -10,13 +10,6 @@
     - Requires level 30
     - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
 
-### Gnomeregan (24-34)
-  * 🍎 `Goblin Transponder`
-  * [ ] Rig Wars
-    - (requires level 25) can be picked up from Nogg in Orgrimmar. The  Thermaplugg's Safe Combination drops from Mekgineer Thermaplugg, and the  Rig Blueprints is contained in Thermaplugg's Safe, located on the north side of the Tinkers' Court. Notable Loot:  Civinad Robes,  Triprunner Dungarees,  Dual Reinforced Leggings
-  * [x] Chief Engineer Scooty
-    - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
-
 ### SM - Scarlet Monastery
   * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
   * `!` Into The Scarlet Monastery
@@ -86,6 +79,13 @@
   * [ ] Family Tree
 
 ***
+
+### Gnomeregan (24-34)
+  * 🍎 `Goblin Transponder`
+  * [x] Rig Wars
+    - (requires level 25) can be picked up from Nogg in Orgrimmar. The  Thermaplugg's Safe Combination drops from Mekgineer Thermaplugg, and the  Rig Blueprints is contained in Thermaplugg's Safe, located on the north side of the Tinkers' Court. Notable Loot:  Civinad Robes,  Triprunner Dungarees,  Dual Reinforced Leggings
+  * [x] Chief Engineer Scooty
+    - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
 
 ### Desolace
   * [x] Hunting in Stranglethorn
