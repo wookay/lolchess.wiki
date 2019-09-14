@@ -44,3 +44,8 @@
 
 * **Sell expensive**   Schematic: Goblin Jumper Cables  
   - buy: 20 silver
+
+### Blacksmithing
+
+* Plans: Solid Iron Maul
+  - buy: 30 silver
