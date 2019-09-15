@@ -44,18 +44,6 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
   * [ ] The Crown of Will
     - Locations: Alterac Mountains, 39 level
 
-### Thunder Bluff
-  * [x] Frostmaw
-    - Locations: Alterac Mountains, 37 level
-    - 🍎 `Kodo Skin Scroll`
-  * [x] The Sacred Flame
-    - Cloven Hoof: 0/1
-    * https://classic.wowhead.com/quest=1196/the-sacred-flame
-      You can get to the Thousand Needles by taking the Great Lift at the southern edge of the Barrens.
-  * [x] Steelsnap
-    - Steelsnap's Rib: 0/1
-    * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
-
 ### Warlock
   * [ ] Fragments of the Orb of Orahil
     - Locations: Desolace, level 40
@@ -84,6 +72,18 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - [x] BFD - for the 3 smaller fragments
 
 ***
+
+### Thunder Bluff
+  * [x] Frostmaw
+    - Locations: Alterac Mountains, 37 level
+    - 🍎 `Kodo Skin Scroll`
+  * [x] The Sacred Flame
+    - Cloven Hoof: 0/1
+    * https://classic.wowhead.com/quest=1196/the-sacred-flame
+      You can get to the Thousand Needles by taking the Great Lift at the southern edge of the Barrens.
+  * [x] Steelsnap
+    - Steelsnap's Rib: 0/1
+    * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
 
 ### RFK - Razorfen Kraul (30-40)
   * ~~Blueleaf Tubers~~
