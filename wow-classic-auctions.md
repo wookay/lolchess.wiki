@@ -50,6 +50,9 @@
 * **Sell expensive**   Schematic: Goblin Jumper Cables  
   - buy: 20 silver
 
+* Schematic: Green Firework
+  - buy: 18 silver
+
 ### Blacksmithing
 
 * Plans: Solid Iron Maul
