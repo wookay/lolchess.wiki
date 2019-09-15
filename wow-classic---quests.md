@@ -42,6 +42,7 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
   * [ ] To Steal From Thieves
     - Locations: Arathi Highlands, 36 level
   * [ ] The Crown of Will
+    - Locations: Alterac Mountains, 39 level
 
 ### Thunder Bluff
   * [ ] Frostmaw
