@@ -45,7 +45,7 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - Locations: Alterac Mountains, 39 level
 
 ### Thunder Bluff
-  * [ ] Frostmaw
+  * [x] Frostmaw
     - Locations: Alterac Mountains, 37 level
     - 🍎 `Kodo Skin Scroll`
   * [x] The Sacred Flame
