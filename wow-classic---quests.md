@@ -57,7 +57,12 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
 
 ### Warlock
+  * [ ] Fragments of the Orb of Orahil
+    - Locations: Desolace, level 40
   * [ ] Components for the Enchanted Gold Bloodrobe
+    * Fine Gold Thread: 0/1
+    * Smoldering Coal: 0/2
+      - Locations: Arathi Highlands
     * 37 level, northeast of Desolace
     - Vial of Hatefury Blood: 0/10
     - Lesser Infernal Stone: 0/1
