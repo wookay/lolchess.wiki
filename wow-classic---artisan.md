@@ -2,9 +2,17 @@
   - 200/300
 Learning Artisan Herbalism is easy, as many NPCs in major cities can train it! If you don't know where to find them, ask a city guard for help and they will place a red flag with a golden ! on your map. You need to be level 25, with skill level 200, to learn Artisan Herbalism.
 
-### cooking
+### Artisan Cooking Quest - Clamlette Surprise
   - 204/225
-https://github.com/wookay/lolchess/wiki/wow-classic---cooking
+To learn Artisan Cooking, you must first complete a quest line, be at least level 35, and have your  Cooking skill level at least 225.
+Horde, pick up the quest To Gadgetzan You Go! from Zamja in Orgrimmar.
+Alliance, pick up the quest I Know A Guy... from Daryl Riknussun in Ironforge.
+Now that you have the quest, gather the following materials so you're prepared to meet Dirge Quikcleave in Gadgetzan.
+ Giant Egg x12
+ Zesty Clam Meat x10
+ Alterac Swiss x20
+Once you find Dirge Quikcleave in the Gadgetzan Inn, he'll give you a follow-up quest entitled, Clamlette Surprise. Hand in all of the materials and you will learn Artisan Cooking and receive 20  Clamlette Surprise.
+https://www.wowhead.com/news=294907/classic-wow-artisan-profession-quests-and-trainer-locations#artisan-cooking-quest-clamlette-surprise
 
 ### Artisan First Aid Quest - Triage
   - 210/225
