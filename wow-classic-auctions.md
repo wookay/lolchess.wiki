@@ -45,6 +45,9 @@
   - buy: 6 silver 50 copper`
   - sold: 20 silver
 
+* Pattern: Black Swashbuckler's Shirt
+  - buy: 15 silver
+
 ### Engineering
 
 * **Sell expensive**   Schematic: Goblin Jumper Cables  
@@ -63,3 +66,8 @@
 
 * Formula: Enchant Boots - Minor Agility
   - buy: 10 silver
+
+### Cage
+
+* Parrot Cage (Senegal)
+  - buy: 40 silver
