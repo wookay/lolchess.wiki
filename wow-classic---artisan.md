@@ -1,9 +1,11 @@
 ### Artisan Herbalism Trainer
   - 200/300
+
 Learning Artisan Herbalism is easy, as many NPCs in major cities can train it! If you don't know where to find them, ask a city guard for help and they will place a red flag with a golden ! on your map. You need to be level 25, with skill level 200, to learn Artisan Herbalism.
 
 ### Artisan Cooking Quest - Clamlette Surprise
   - 204/225
+
 To learn Artisan Cooking, you must first complete a quest line, be at least level 35, and have your  Cooking skill level at least 225.
 Horde, pick up the quest To Gadgetzan You Go! from Zamja in Orgrimmar.
 Alliance, pick up the quest I Know A Guy... from Daryl Riknussun in Ironforge.
@@ -16,6 +18,7 @@ https://www.wowhead.com/news=294907/classic-wow-artisan-profession-quests-and-tr
 
 ### Artisan First Aid Quest - Triage
   - 210/225
+
 Upon reaching level 35 and a First Aid skill of 225, the quest Alliance Trauma/Horde Trauma will become available. This bread-crumb quest will lead to Triage/Triage. The bread-crumb quest is optional and not required, so players can travel to Arathi Highlands (Doctor Gregory Victor) or Dustwallow Marsh (Doctor Gustaf VanHowzen) to pick up the 'Triage' quest so long as they meet the level and skill requirements.
 The 'Triage' quest's criteria is to save 15 patients without having 6 patients die, and can be re-attempted if failed. The provided  Triage Bandage must be used to save the patients.
 
