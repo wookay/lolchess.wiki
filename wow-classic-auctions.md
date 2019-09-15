@@ -56,6 +56,9 @@
 * Schematic: Green Firework
   - buy: 18 silver
 
+* Schematic: Accurate Scope
+  - buy: 20 silver
+
 ### Blacksmithing
 
 * Plans: Solid Iron Maul
