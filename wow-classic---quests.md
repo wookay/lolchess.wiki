@@ -2,7 +2,7 @@
   * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
   * [ ] Into The Scarlet Monastery
     - Horde quest to defeat bosses in multiple wings, rewards  Sword of Omen,  Prophetic Cane, or  Dragon's Blood Necklace. Requires level 33, starts from Varimathras in Undercity.
-  * `!` Vorrel's Revenge
+  * [ ] Vorrel's Revenge
     - This Horde quest takes you to **Scarlet Monastery graveyard**, rewarding  Mantle of Woe or  Grimsteel Cape and  Vorrel's Boots. Requires level 25, and starts from Vorrel Sengutz inside the Graveyard.
   * `!` Compendium of the Fallen
     - This Horde quest objective is `to loot a book` in **Scarlet Monastery library's Athenaeum**, rewarding  Vile Protector,  Forcestone Buckler or  Omega Orb. Requires level 29 and starts from Sage Truthseeker in Thunder Bluff. This quest is not available to the Undead race.
