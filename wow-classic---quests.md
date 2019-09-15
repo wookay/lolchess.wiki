@@ -48,7 +48,7 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
   * [ ] Fragments of the Orb of Orahil
     - Locations: Desolace, level 40
   * [ ] Components for the Enchanted Gold Bloodrobe
-    * Fine Gold Thread: 0/1
+    * [x] Fine Gold Thread: 0/1
     * Smoldering Coal: 0/2
       - Locations: Arathi Highlands
     * 37 level, northeast of Desolace
