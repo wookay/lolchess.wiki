@@ -1,5 +1,3 @@
-
-
 ### SM - Scarlet Monastery
   * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
   * [ ] Into The Scarlet Monastery
@@ -13,6 +11,23 @@
   * [x] Hearts of Zeal
     - Horde quest from Master Apothecary Faranell in Undercity to collect 20  Heart of Zeal from mobs outside the instances.
 
+### Uldaman (35-45)
+  * [ ] Reclaimed Treasures
+    - Requires level 33, Shareable. Starts from Patrick Garrett in Undercity and requires you to loot Garrett Family Chest. Rewards:  Energized Stone Circle,  Duracin Bracers,  Everlast Boots
+  * `!` Uldaman Reagent Run
+    - Requires level 36, Shareable if prerequisite quest  Badlands Reagent Run is completed by other player. Started by Jarkal Mossmeld in Kargath and requires you to loot  Magenta Fungus Cap.
+Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands Reagent Run II which teaches you how to make  Restorative Potion.
+  * `!` Necklace Recovery, Take 3
+    - Requires level 37 and starts from  Shattered Necklace dropped by Shadowforge or Shadowvault mobs, which is required to complete  Necklace Recovery from Dran Droffers. ]This is a long questline which ultimately rewards  Jarkal's Enhancing Necklace.
+  * `!` Solution to Doom
+    - Requires level 30, Shareable. Starts from Theldurin the Lost in Badlands and requires you to loot  Tablet of Ryun'eh in the Ancient Chest in the Sealed Hall.
+Rewards  Doomsayer's Robe - note the negative stamina!
+  * `!` The Platinum Discs
+    - Requires level 40. Interact with The Discs of Norgannon to hear ALL the lore, then the quest will pop up.
+Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater Mana Potion
+  * `!` Power Stones
+    - Requires level 30, Shareable. Starts from Rigglefuzz in the Badlands and requires you to loot Power Stones from Shadowforge Dwarves.
+
 ### RFD - Razorfen Downs (40-50)
   * `!` Bring the End
     - Requires level 37
@@ -22,10 +37,6 @@
     - Escort Belnistrasz to the Quilboar's idol in Razorfen Downs.
   * `!` A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
-
-### Uldaman
-  * [ ] Reclaimed Treasures
-    - 43 level
 
 ### Undercity
   * [ ] To Steal From Thieves
