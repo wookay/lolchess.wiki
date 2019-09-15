@@ -36,6 +36,7 @@
 
 * Pattern: Dark Silk Shirt
   - buy: 9 silver 90 copper
+  - sold: 12 silver 87 copper
 
 * Pattern: Blue Overalls
   - buy: 3 silver 60 copper
@@ -53,6 +54,7 @@
 
 * Plans: Solid Iron Maul
   - buy: 30 silver
+  - sold: 39 silver 48 copper
 
 ### Enchanting
 
