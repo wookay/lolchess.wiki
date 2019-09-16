@@ -58,6 +58,7 @@
 
 * Schematic: Accurate Scope
   - buy: 20 silver
+  - sold: 28 silver 55 copper
 
 ### Blacksmithing
 
