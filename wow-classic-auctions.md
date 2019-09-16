@@ -14,6 +14,9 @@
 
 ### Leatherworking
 
+* Pattern: Barbaric Bracers
+  - buy: 18 silver
+
 * 🆖 Pattern: Earthen Leather Shoulders
   - buy: 20 silver
   - sold: 29 silver 50 copper
