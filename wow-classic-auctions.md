@@ -50,7 +50,7 @@
 
 ### Engineering
 
-* **Sell expensive**   Schematic: Goblin Jumper Cables  
+* Schematic: Goblin Jumper Cables  
   - buy: 20 silver
 
 * Schematic: Green Firework
