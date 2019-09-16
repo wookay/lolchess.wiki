@@ -48,7 +48,10 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
 ### Warlock
   * [ ] Fragments of the Orb of Orahil
     - Locations: Desolace, level 40
-  * [ ] Components for the Enchanted Gold Bloodrobe
+  * [ ] Shard of a Felhound
+    - 🍎 `Felhas Ruby`
+    - Locations: Desolace
+  * [x] Components for the Enchanted Gold Bloodrobe
     * [x] Fine Gold Thread: 0/1
     * Smoldering Coal: 0/2
       - Locations: Arathi Highlands
