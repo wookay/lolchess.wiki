@@ -55,9 +55,11 @@
 
 * Schematic: Goblin Jumper Cables  
   - buy: 20 silver
+  - sold: 40 silver 90 copper
 
 * Schematic: Green Firework
   - buy: 18 silver
+  - sold: 24 silver 63 copper
 
 * Schematic: Accurate Scope
   - buy: 20 silver
