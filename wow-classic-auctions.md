@@ -79,7 +79,7 @@
 
 ### Enchanting
 
-* Formula: Enchant Chest - Minor Mana
+* 🆖 Formula: Enchant Chest - Minor Mana
   - buy: 2 silver 70 copper
 
 * 🆖 Formula: Enchant Boots - Minor Agility
