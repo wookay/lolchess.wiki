@@ -20,6 +20,9 @@
 
 ### Tailoring
 
+* Pattern: Blue Linen Rob
+  - buy: 3 silver
+
 * Pattern: Red Woolen Bag
   - buy: 5 silver
 
@@ -75,3 +78,8 @@
 
 * Parrot Cage (Senegal)
   - buy: 40 silver
+
+### Alchemy
+
+* Recipe: Rage Potion
+  - buy: 1 silver
