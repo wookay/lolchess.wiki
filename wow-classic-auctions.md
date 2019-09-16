@@ -14,7 +14,7 @@
 
 ### Leatherworking
 
-* Pattern: Earthen Leather Shoulders
+* 🆖 Pattern: Earthen Leather Shoulders
   - buy: 20 silver
   - sold: 29 silver 50 copper
 
@@ -23,7 +23,7 @@
 * Pattern: Blue Linen Rob
   - buy: 3 silver
 
-* Pattern: Red Woolen Bag
+* 🆖 Pattern: Red Woolen Bag
   - buy: 5 silver
 
 * Pattern: Crimson Silk Cloak
