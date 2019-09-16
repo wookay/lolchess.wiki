@@ -20,6 +20,9 @@
 
 ### Tailoring
 
+* Pattern: Enchanted Mageweave Pouch
+  - buy: 54 silver
+
 * Pattern: Blue Linen Rob
   - buy: 3 silver
 
@@ -72,6 +75,9 @@
   - sold: 39 silver 48 copper, 44 silver 23 copper
 
 ### Enchanting
+
+* Formula: Enchant Chest - Minor Mana
+  - buy: 2 silver 70 copper
 
 * 🆖 Formula: Enchant Boots - Minor Agility
   - buy: 10 silver
