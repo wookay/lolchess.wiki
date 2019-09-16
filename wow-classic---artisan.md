@@ -7,7 +7,7 @@ Learning Artisan Herbalism is easy, as many NPCs in major cities can train it! I
   - 204/225
 
 To learn Artisan Cooking, you must first complete a quest line, be at least level 35, and have your  Cooking skill level at least 225.
-Horde, pick up the quest To Gadgetzan You Go! from Zamja in Orgrimmar.
+Horde, pick up the quest `To Gadgetzan You Go!` from **Zamja** in **Orgrimmar**.
 Alliance, pick up the quest I Know A Guy... from Daryl Riknussun in Ironforge.
 Now that you have the quest, gather the following materials so you're prepared to meet Dirge Quikcleave in Gadgetzan.
  Giant Egg x12
