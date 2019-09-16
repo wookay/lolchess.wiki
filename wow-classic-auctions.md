@@ -94,3 +94,4 @@
 
 * Recipe: Rage Potion
   - buy: 1 silver
+  - sold: 10 silver 49 copper
