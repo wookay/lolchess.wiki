@@ -46,7 +46,7 @@
   - sold: 20 silver
 
 * Pattern: Black Swashbuckler's Shirt
-  - buy: 15 silver
+  - buy: 15 silver, 30 silver 17 copper
 
 ### Engineering
 
@@ -63,7 +63,7 @@
 
 * Plans: Solid Iron Maul
   - buy: 30 silver
-  - sold: 39 silver 48 copper
+  - sold: 39 silver 48 copper, 44 silver 23 copper
 
 ### Enchanting
 
