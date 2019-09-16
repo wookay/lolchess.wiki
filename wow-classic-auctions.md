@@ -73,7 +73,7 @@
 
 ### Enchanting
 
-* Formula: Enchant Boots - Minor Agility
+* 🆖 Formula: Enchant Boots - Minor Agility
   - buy: 10 silver
 
 ### Cage
