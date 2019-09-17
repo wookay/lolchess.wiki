@@ -40,6 +40,11 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
   * `!` A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
+### Orgrimmar
+  * [ ] The Burning of Spirits
+    - 🍎 `Burning Gem`
+    - Locations: Desolace https://classic.wowhead.com/quest=1435/the-burning-of-spirits
+
 ### Undercity
   * [ ] To Steal From Thieves
     - Locations: Arathi Highlands, 36 level
