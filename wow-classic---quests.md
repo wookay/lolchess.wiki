@@ -19,6 +19,7 @@
     - Requires level 36, Shareable if prerequisite quest  `Badlands Reagent Run` is completed by other player. Started by Jarkal Mossmeld in Kargath and requires you to loot  Magenta Fungus Cap.
 Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands Reagent Run II which teaches you how to make  Restorative Potion.
   * `!` Necklace Recovery, Take 3
+    - Locations: Orgrimmar
     - Requires level 37 and starts from  Shattered Necklace dropped by Shadowforge or Shadowvault mobs, which is required to complete  Necklace Recovery from Dran Droffers. This is a long questline which ultimately rewards  Jarkal's Enhancing Necklace.
   * [ ] Solution to Doom
     - Requires level 30, Shareable. Starts from Theldurin the Lost in Badlands and requires you to loot  Tablet of Ryun'eh in the Ancient Chest in the Sealed Hall.
