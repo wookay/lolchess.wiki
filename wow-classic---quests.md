@@ -45,6 +45,10 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - 🍎 `Burning Gem`
     - Locations: Desolace https://classic.wowhead.com/quest=1435/the-burning-of-spirits
 
+### Desolace
+  * [ ] Catch of the Day
+    - Talk to the local fisherman Jinar'Zillen and bring me back my favorite, Bloodbelly fish. The road south of here will take you west to the troll village.
+
 ### Undercity
   * [ ] To Steal From Thieves
     - Locations: Arathi Highlands, 36 level
