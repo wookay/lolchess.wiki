@@ -16,6 +16,7 @@
 
 * Pattern: Barbaric Bracers
   - buy: 18 silver
+  - sold: 50 silver 50 copper
 
 * 🆖 Pattern: Earthen Leather Shoulders
   - buy: 20 silver
