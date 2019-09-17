@@ -26,6 +26,7 @@
 
 * Pattern: Enchanted Mageweave Pouch
   - buy: 54 silver
+  - sold: 85 silver
 
 * Pattern: Blue Linen Rob
   - buy: 3 silver
