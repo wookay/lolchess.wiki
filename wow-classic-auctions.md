@@ -1,5 +1,8 @@
 ### Cooking
 
+* Expert Cookbook
+  - buy: 1 gold
+
 * Recipe: Carrion Surprise
   - buy: 50 silver
 
