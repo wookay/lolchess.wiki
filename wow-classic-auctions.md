@@ -24,6 +24,9 @@
 
 ### Tailoring
 
+* Pattern: Icy Cloak
+  - buy: 15 silver
+
 * Pattern: Enchanted Mageweave Pouch
   - buy: 54 silver
   - sold: 85 silver
