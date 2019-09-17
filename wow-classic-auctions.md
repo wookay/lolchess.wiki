@@ -1,5 +1,14 @@
 ### Cooking
 
+* Recipe: Carrion Surprise
+  - buy: 50 silver
+
+* Recipe: Heavy Crocolisk Stew
+  - buy: 20 silver
+
+* Recipe: Dragonbreath Chili
+  - buy: 70 silver
+
 * Recipe: Roast Raptor
   - buy: 50 silver
   - sold: 59 silver 48 copper
