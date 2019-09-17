@@ -18,7 +18,7 @@
   * [ ] Uldaman Reagent Run
     - Requires level 36, Shareable if prerequisite quest  `Badlands Reagent Run` is completed by other player. Started by Jarkal Mossmeld in Kargath and requires you to loot  Magenta Fungus Cap.
 Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands Reagent Run II which teaches you how to make  Restorative Potion.
-  * `!` Necklace Recovery, Take 3
+  * [ ] Necklace Recovery, Take 3
     - Locations: Orgrimmar
     - Requires level 37 and starts from  Shattered Necklace dropped by Shadowforge or Shadowvault mobs, which is required to complete  Necklace Recovery from Dran Droffers. This is a long questline which ultimately rewards  Jarkal's Enhancing Necklace.
   * [ ] Solution to Doom
@@ -43,13 +43,13 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
 ### Undercity
   * [ ] To Steal From Thieves
     - Locations: Arathi Highlands, 36 level
-  * [ ] The Crown of Will
-    - Locations: Alterac Mountains, 39 level
+
+***
 
 ### Warlock
-  * [ ] Fragments of the Orb of Orahil
+  * [x] Fragments of the Orb of Orahil
     - Locations: Desolace, level 40
-  * [ ] Shard of a Felhound
+  * [x] Shard of a Felhound
     - 🍎 `Felhas Ruby`
     - Locations: Desolace
   * [x] Components for the Enchanted Gold Bloodrobe
@@ -75,8 +75,6 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
   * [x] The Orb of Soran'ruk
     - [x] SFK - for the large fragment
     - [x] BFD - for the 3 smaller fragments
-
-***
 
 ### Thunder Bluff
   * [x] Frostmaw
