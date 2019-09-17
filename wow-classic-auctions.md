@@ -8,6 +8,7 @@
 
 * Recipe: Heavy Crocolisk Stew
   - buy: 20 silver
+  - sold: 29 silver 50 copper
 
 * Recipe: Dragonbreath Chili
   - buy: 70 silver
