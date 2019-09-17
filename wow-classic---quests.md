@@ -41,13 +41,9 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
 ### Orgrimmar
-  * [ ] The Burning of Spirits
+  * [x] The Burning of Spirits
     - 🍎 `Burning Gem`
     - Locations: Desolace https://classic.wowhead.com/quest=1435/the-burning-of-spirits
-
-### Desolace
-  * [ ] Catch of the Day
-    - Talk to the local fisherman Jinar'Zillen and bring me back my favorite, Bloodbelly fish. The road south of here will take you west to the troll village.
 
 ### Undercity
   * [ ] To Steal From Thieves
@@ -121,6 +117,8 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
 
 ### Desolace
+  * [x] Catch of the Day
+    - Talk to the local fisherman Jinar'Zillen and bring me back my favorite, Bloodbelly fish. The road south of here will take you west to the troll village.
   * [x] Hunting in Stranglethorn
     - bring `Roon's Kodo Horn`
     - Location: Stranglethorn Vale
