@@ -118,7 +118,7 @@
 
 ### Cage
 
-* Parrot Cage (Senegal)
+* 🆖 Parrot Cage (Senegal)
   - buy: 40 silver
 
 ### Alchemy
