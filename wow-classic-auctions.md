@@ -38,12 +38,13 @@
   - sold: 29 silver 50 copper
 
 - Pattern: Barbaric Leggings
-  - buy: 6 silver 50 copper
+  - buy: 6 silver 50 copper, 14 silver 57 copper
 
 ### Tailoring
 
 * Pattern: Icy Cloak
   - buy: 15 silver
+  - sold: 19 silver 72 copper
 
 * Pattern: Enchanted Mageweave Pouch
   - buy: 54 silver
@@ -113,6 +114,7 @@
 
 * Formula: Enchant Bracer - Lesser Deflection
   - buy: 30 silver
+  - sold: 39 silver 48 copper
 
 ### Cage
 
