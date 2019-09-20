@@ -5,6 +5,7 @@
 
 * Recipe: Carrion Surprise
   - buy: 50 silver
+  - sold: 59 silver 48 copper
 
 * Recipe: Heavy Crocolisk Stew
   - buy: 20 silver
@@ -12,14 +13,15 @@
 
 * Recipe: Dragonbreath Chili
   - buy: 70 silver
+  - sold: 79 silver 48 copper
 
 * Recipe: Roast Raptor
   - buy: 50 silver
-  - sold: 59 silver 48 copper
+  - sold: 59 silver 48 copper, 68 silver 98 copper
 
 * Recipe: Jungle Stew
   - buy: 30 silver
-  - sold: 39 silver 48 copper
+  - sold: 39 silver 48 copper, 48 silver 98 copper
 
 * Recipe: Curiously Tasty Omelet
   - buy: 16 silver
