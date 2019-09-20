@@ -108,6 +108,9 @@
 * 🆖 Formula: Enchant Boots - Minor Agility
   - buy: 10 silver
 
+* Formula: Enchant Bracer - Lesser Deflection
+  - buy: 30 silver
+
 ### Cage
 
 * Parrot Cage (Senegal)
