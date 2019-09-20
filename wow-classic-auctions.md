@@ -37,6 +37,9 @@
   - buy: 20 silver
   - sold: 29 silver 50 copper
 
+- Pattern: Barbaric Leggings
+  - buy: 6 silver 50 copper
+
 ### Tailoring
 
 * Pattern: Icy Cloak
