@@ -3,6 +3,7 @@
   * [x] Reclaimed Treasures
     - Requires level 33, Shareable. Starts from Patrick Garrett in Undercity and requires you to loot Garrett Family Chest. Rewards:  Energized Stone Circle,  Duracin Bracers,  Everlast Boots
   * [ ] Uldaman Reagent Run
+    - Magenta Fungus Cap: 0/12
     - Requires level 36, Shareable if prerequisite quest  `Badlands Reagent Run` is completed by other player. Started by Jarkal Mossmeld in Kargath and requires you to loot  Magenta Fungus Cap.
 Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands Reagent Run II which teaches you how to make  Restorative Potion.
   * [ ] Necklace Recovery, Take 2
