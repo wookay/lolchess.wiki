@@ -27,7 +27,7 @@
 
 * Recipe: Curiously Tasty Omelet
   - buy: 16 silver
-  - sold: 29 silver 30 copper
+  - sold: 29 silver 30 copper, 26 silver 15 copper
 
 * Recipe: Rockscale Cod
   - `Booty Bay - Kelsey Yance <Cook>`
