@@ -130,6 +130,12 @@
 * 🆖 Parrot Cage (Senegal)
   - buy: 40 silver
 
+### Supplies
+
+* Gyrochronatom
+  - `Booty Bay - Mazk Snipeshot <Engineering Supplies>`
+  - buy: 30 silver
+
 ### Alchemy
 
 * Recipe: Rage Potion
