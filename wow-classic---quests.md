@@ -28,6 +28,9 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
   * `!` A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
+### Zul'Farrak
+  * [ ] Tabetha's Task
+
 ### The Hinterlands
   * [ ] Grim Message
     - 🍎 `Nimboya's Pike`
