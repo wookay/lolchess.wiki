@@ -17,7 +17,7 @@
   - sold: 79 silver 48 copper
 
 * 🏅 Recipe: Roast Raptor
-  - Grom'gol Base Camp - Nerrist <Trade Goods>
+  - `Grom'gol Base Camp - Nerrist <Trade Goods>`
   - buy: 50 silver
   - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper
 
