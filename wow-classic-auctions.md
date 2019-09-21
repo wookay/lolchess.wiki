@@ -29,6 +29,10 @@
   - buy: 16 silver
   - sold: 29 silver 30 copper
 
+* Recipe: Rockscale Cod
+  - `Booty Bay - Kelsey Yance <Cook>`
+  - buy: 22 silver
+
 ### Leatherworking
 
 * Pattern: Barbaric Bracers
