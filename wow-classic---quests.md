@@ -44,7 +44,7 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
 
 ### Tanaris
   * Tanaris Field Sampling https://classicdb.ch/?quest=654
-   - 🍎 `Field Testing Kit`
+    - 🍎 `Field Testing Kit`
 
 ***
 
