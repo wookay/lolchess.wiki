@@ -58,6 +58,7 @@
 
 * Pattern: Blue Linen Rob
   - buy: 3 silver
+  - sold: 6 silver 6 copper
 
 * 🆖 Pattern: Red Woolen Bag
   - buy: 5 silver
