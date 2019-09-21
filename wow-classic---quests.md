@@ -31,11 +31,11 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
   * [ ] Grim Message
     - 🍎 `Nimboya's Pike`
 
-### Undercity
-  * [ ] To Steal From Thieves
-    - Locations: Arathi Highlands, 36 level
-
 ***
+
+### Undercity
+  * [x] To Steal From Thieves
+    - Locations: Arathi Highlands, 36 level
 
 ### SM - Scarlet Monastery
   * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
