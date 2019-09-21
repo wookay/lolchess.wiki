@@ -29,7 +29,8 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
 ### Zul'Farrak
-  * [ ] Tabetha's Task
+  * Tiara of the Deep
+    - [x] Tabetha's Task
 
 ### The Hinterlands
   * [ ] Grim Message
