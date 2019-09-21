@@ -2,6 +2,7 @@
 
 * Expert Cookbook
   - buy: 1 gold
+  - sold
 
 * Recipe: Carrion Surprise
   - buy: 50 silver
@@ -15,9 +16,9 @@
   - buy: 70 silver
   - sold: 79 silver 48 copper
 
-* Recipe: Roast Raptor
+* 🏅 Recipe: Roast Raptor
   - buy: 50 silver
-  - sold: 59 silver 48 copper, 68 silver 98 copper
+  - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper
 
 * Recipe: Jungle Stew
   - buy: 30 silver
