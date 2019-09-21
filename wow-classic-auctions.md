@@ -105,6 +105,9 @@
 * 🆖 Plans: Mithril Scale Bracers
   - buy: 60 silver
 
+* Plans: Massive Iron Axe
+  - buy: 44 silver
+
 ### Enchanting
 
 * 🆖 Formula: Enchant Chest - Minor Mana
