@@ -98,9 +98,9 @@
 
 ### Blacksmithing
 
-* Plans: Solid Iron Maul
+* 🏅 Plans: Solid Iron Maul
   - buy: 30 silver
-  - sold: 39 silver 48 copper, 44 silver 23 copper
+  - sold: 39 silver 48 copper, 44 silver 23 copper, 47 silver 19 copper
 
 * 🆖 Plans: Mithril Scale Bracers
   - buy: 60 silver
