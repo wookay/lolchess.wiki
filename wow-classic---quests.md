@@ -12,6 +12,7 @@ Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands 
     - Requires level 30, Shareable. Starts from Theldurin the Lost in Badlands and requires you to loot  Tablet of Ryun'eh in the Ancient Chest in the Sealed Hall.
 Rewards  Doomsayer's Robe - note the negative stamina!
   * `!` The Platinum Discs
+    - This NPC or object can be found in Uldaman.
     - Requires level 40. Interact with The Discs of Norgannon to hear ALL the lore, then the quest will pop up.
 Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater Mana Potion
   * [ ] Power Stones
