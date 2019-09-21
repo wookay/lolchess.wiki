@@ -29,15 +29,21 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
 ### Zul'Farrak
-  * Tiara of the Deep
-    - [x] Tabetha's Task
+  * `!` The Spider God
+  * `!` Troll Temper
+  * `!` Scarab Shells
+  * [ ] Tiara of the Deep
+     - [x] Tabetha's Task
+  * `!` The Prophecy of Mosh'aru
+  * `!` Divino-matic Rod
+  * `!` Gahz'rilla
 
 ### The Hinterlands
   * [ ] Grim Message
     - 🍎 `Nimboya's Pike`
 
-
-* Tanaris Field Sampling https://classicdb.ch/?quest=654
+### Tanaris
+  * Tanaris Field Sampling https://classicdb.ch/?quest=654
    - 🍎 `Field Testing Kit`
 
 ***
