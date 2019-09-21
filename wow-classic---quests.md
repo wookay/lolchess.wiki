@@ -1,16 +1,3 @@
-### SM - Scarlet Monastery
-  * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
-  * [ ] Into The Scarlet Monastery
-    - Horde quest to defeat bosses in multiple wings, rewards  Sword of Omen,  Prophetic Cane, or  Dragon's Blood Necklace. Requires level 33, starts from Varimathras in Undercity.
-  * [x] Vorrel's Revenge
-    - This Horde quest takes you to **Scarlet Monastery graveyard**, rewarding  Mantle of Woe or  Grimsteel Cape and  Vorrel's Boots. Requires level 25, and starts from Vorrel Sengutz inside the Graveyard.
-      - Locations: Lake Lordamere
-  * ~~Compendium of the Fallen~~
-    - This Horde quest objective is `to loot a book` in **Scarlet Monastery library's Athenaeum**, rewarding  Vile Protector,  Forcestone Buckler or  Omega Orb. Requires level 29 and starts from Sage Truthseeker in Thunder Bluff. **This quest is not available to the Undead race**.
-  * [x] Test of Lore
-    - This Horde quest is part of a long series which ultimately rewards  Windstorm Hammer or  Dancing Flame. It requires level 25, and the first quest in the chain starts from Dorn Plainstalker in Thousand Needles.
-  * [x] Hearts of Zeal
-    - Horde quest from Master Apothecary Faranell in Undercity to collect 20  Heart of Zeal from mobs outside the instances.
 
 ### Uldaman (35-45)
   * [ ] Reclaimed Treasures
@@ -49,6 +36,20 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - Locations: Arathi Highlands, 36 level
 
 ***
+
+### SM - Scarlet Monastery
+  * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
+  * [x] Into The Scarlet Monastery
+    - Horde quest to defeat bosses in multiple wings, rewards  Sword of Omen,  Prophetic Cane, or  Dragon's Blood Necklace. Requires level 33, starts from Varimathras in Undercity.
+  * [x] Vorrel's Revenge
+    - This Horde quest takes you to **Scarlet Monastery graveyard**, rewarding  Mantle of Woe or  Grimsteel Cape and  Vorrel's Boots. Requires level 25, and starts from Vorrel Sengutz inside the Graveyard.
+      - Locations: Lake Lordamere
+  * ~~Compendium of the Fallen~~
+    - This Horde quest objective is `to loot a book` in **Scarlet Monastery library's Athenaeum**, rewarding  Vile Protector,  Forcestone Buckler or  Omega Orb. Requires level 29 and starts from Sage Truthseeker in Thunder Bluff. **This quest is not available to the Undead race**.
+  * [x] Test of Lore
+    - This Horde quest is part of a long series which ultimately rewards  Windstorm Hammer or  Dancing Flame. It requires level 25, and the first quest in the chain starts from Dorn Plainstalker in Thousand Needles.
+  * [x] Hearts of Zeal
+    - Horde quest from Master Apothecary Faranell in Undercity to collect 20  Heart of Zeal from mobs outside the instances.
 
 ### Orgrimmar
   * [x] The Burning of Spirits
