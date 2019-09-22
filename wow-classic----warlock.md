@@ -7,7 +7,7 @@
   - Phase Shift
 
 * Voidwalker
-  - Consume Shadows - Rank 3
+  - Consume Shadows - Rank 3 []4
   - Sacrifice - Rank 4
   - Suffering - Rank 2
   - Torment - Rank 4
@@ -22,3 +22,4 @@
   - Devour Magic - Rank 2
   - Spell Lock - Rank 1
   - Tainted Blood - Rank 2
+  - [] Paranoia
