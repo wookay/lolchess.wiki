@@ -7,6 +7,7 @@
 * Recipe: Smoked Sagefish
   - `Revantusk Village - Otho Moji'ko <Cooking Supplier>`
   - buy: 5 silver
+  - sold: 29 silver 22 copper
 
 * Recipe: Carrion Surprise
   - buy: 50 silver
@@ -31,7 +32,7 @@
 
 * 🏅 Recipe: Curiously Tasty Omelet
   - buy: 16 silver
-  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper
+  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper
 
 * Recipe: Rockscale Cod
   - `Booty Bay - Kelsey Yance <Cook>`
@@ -45,7 +46,7 @@
 
 * 🆖 Pattern: Earthen Leather Shoulders
   - buy: 20 silver
-  - sold: 29 silver 50 copper
+  - sold: 29 silver 50 copper, 26 silver 75 copper
 
 - Pattern: Barbaric Leggings
   - buy: 6 silver 50 copper, 14 silver 57 copper
@@ -117,6 +118,7 @@
 
 * Plans: Massive Iron Axe
   - buy: 44 silver
+  - sold: 58 silver 85 copper
 
 ### Enchanting
 
