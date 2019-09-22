@@ -4,10 +4,10 @@
   - buy: 1 gold
   - sold
 
-* Recipe: Smoked Sagefish
+* 🏅 Recipe: Smoked Sagefish
   - `Revantusk Village - Otho Moji'ko <Cooking Supplier>`
   - buy: 5 silver
-  - sold: 29 silver 22 copper
+  - sold: 29 silver 22 copper, 33 silver 49 copper
 
 * Recipe: Carrion Surprise
   - buy: 50 silver
