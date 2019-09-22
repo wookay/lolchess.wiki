@@ -49,7 +49,7 @@
   - sold: 29 silver 50 copper, 26 silver 75 copper
 
 - Pattern: Barbaric Leggings
-  - buy: 6 silver 50 copper, 14 silver 57 copper
+  - buy: 6 silver 50 copper, 14 silver 57 copper, 20 silver 91 copper
 
 ### Tailoring
 
