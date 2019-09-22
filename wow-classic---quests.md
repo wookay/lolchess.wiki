@@ -20,13 +20,16 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - Requires level 30, Shareable. Starts from Rigglefuzz in the Badlands and requires you to loot Power Stones from Shadowforge Dwarves.
 
 ### RFD - Razorfen Downs (40-50)
-  * [ ] Bring the End
+  * [ ] Scourge of the Downs
+    - If you agree to aid Belnistrasz, speak with him again and hand the Oathstone he gave you back to him.
+Belnistrasz's Oathstone (Provided)
+  * [x] Bring the End
     - Requires level 37
     - quest starts and ends in Undercity and has objectives in Razorfen Downs.
-  * [ ] An Unholy Alliance
-  * `!` Extinguishing the Idol
+  * [x] An Unholy Alliance
+  * [x] Extinguishing the Idol
     - Escort Belnistrasz to the Quilboar's idol in Razorfen Downs.
-  * `!` A Host of Evil
+  * [x] A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
 ### Zul'Farrak
