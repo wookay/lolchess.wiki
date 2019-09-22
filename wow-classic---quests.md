@@ -60,6 +60,7 @@ Belnistrasz's Oathstone (Provided)
     - Stranglethorn Vale - Mogh the Undying https://classic.wowhead.com/npc=1060/mogh-the-undying
 
 ### Tanaris
+  * Stoley's Shipment
   * Tanaris Field Sampling https://classicdb.ch/?quest=654
     - 🍎 `Field Testing Kit`
 
