@@ -55,6 +55,9 @@ Belnistrasz's Oathstone (Provided)
 ### Undercity
   * The Star, the Hand and the Heart (Elite)
     - 🍎 `Bel'dugur's Note`
+    - Alterac Mountains - Grel'borg the Miser https://classic.wowhead.com/npc=2417/grelborg-the-miser
+    - Dustwallow Marsh - Dagun the Ravenous https://classic.wowhead.com/npc=2937/dagun-the-ravenous
+    - Stranglethorn Vale - Mogh the Undying https://classic.wowhead.com/npc=1060/mogh-the-undying
 
 ### Tanaris
   * Tanaris Field Sampling https://classicdb.ch/?quest=654
