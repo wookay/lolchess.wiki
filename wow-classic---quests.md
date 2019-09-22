@@ -33,7 +33,9 @@ Belnistrasz's Oathstone (Provided)
   * [x] A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
-### Zul'Farrak
+### Sunken Temple (44-52)
+
+### Zul'Farrak (44-54)
   * `!` The Spider God
   * `!` Troll Temper
   * `!` Scarab Shells
@@ -43,7 +45,7 @@ Belnistrasz's Oathstone (Provided)
   * `!` Divino-matic Rod
   * `!` Gahz'rilla
 
-### Maraudon
+### Maraudon (46-55)
   * [ ] Shadowshard Fragments
   * [ ] Vyletongue Corruption
     - 🍎 `Coated Cerulean Vial`
