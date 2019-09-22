@@ -33,7 +33,13 @@ Belnistrasz's Oathstone (Provided)
   * [x] A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
-### Sunken Temple (44-52)
+### Sunken Temple (44-52), Temple of Atal'Hakkar (55-60)
+  * Pool of Tears
+    - Requires level 46, starts from Witch Doctor Uzer'i in Feralas.
+  * The Temple of Atal'Hakkar
+    - Requires level 38, and requires you to do the quest chain starting with  Pool of Tears from Fel'zerul in Stonard. The Fetish of Hakkar drops from any Atal'ai Elites inside and outside the dungeon.
+  * Zapper Fuel
+    - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
 
 ### Zul'Farrak (44-54)
   * `!` The Spider God
