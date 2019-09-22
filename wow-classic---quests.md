@@ -59,6 +59,12 @@ Belnistrasz's Oathstone (Provided)
     - Dustwallow Marsh - Dagun the Ravenous https://classic.wowhead.com/npc=2937/dagun-the-ravenous
     - Stranglethorn Vale - Mogh the Undying https://classic.wowhead.com/npc=1060/mogh-the-undying
 
+### Duskwood
+  * [ ] Nothing But The Truth
+    - Shadow Panther Heart: 5/5
+    - Mire Lore Fungus: 0/1
+    - Deepstrider Tumor: 0/1
+
 ### Tanaris
   * Stoley's Shipment
   * Tanaris Field Sampling https://classicdb.ch/?quest=654
