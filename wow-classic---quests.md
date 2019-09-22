@@ -63,7 +63,7 @@ Belnistrasz's Oathstone (Provided)
   * [ ] Nothing But The Truth
     - Shadow Panther Heart: 5/5
     - Mire Lore Fungus: 0/1
-    - Deepstrider Tumor: 0/1
+    - Deepstrider Tumor: 0/1, Locations: Desolace
 
 ### Tanaris
   * Stoley's Shipment
