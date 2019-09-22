@@ -21,6 +21,7 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
 
 ### RFD - Razorfen Downs (40-50)
   * [ ] Scourge of the Downs
+    - 🍎 `Belnistraz's Oathstone`
     - If you agree to aid Belnistrasz, speak with him again and hand the Oathstone he gave you back to him.
 Belnistrasz's Oathstone (Provided)
   * [x] Bring the End
@@ -45,10 +46,15 @@ Belnistrasz's Oathstone (Provided)
 ### Maraudon
   * [ ] Shadowshard Fragments
   * [ ] Vyletongue Corruption
+    - 🍎 `Coated Cerulean Vial`
 
 ### The Hinterlands
   * [ ] Grim Message
     - 🍎 `Nimboya's Pike`
+
+### Undercity
+  * The Star, the Hand and the Heart (Elite)
+    - 🍎 `Bel'dugur's Note`
 
 ### Tanaris
   * Tanaris Field Sampling https://classicdb.ch/?quest=654
