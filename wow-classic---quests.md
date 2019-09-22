@@ -41,6 +41,7 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
 
 ### Maraudon
   * [ ] Shadowshard Fragments
+  * [ ] Vyletongue Corruption
 
 ### The Hinterlands
   * [ ] Grim Message
