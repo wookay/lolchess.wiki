@@ -32,8 +32,6 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
   * [ ] Power Stones
     - Requires level 30, Shareable. Starts from Rigglefuzz in the Badlands and requires you to loot Power Stones from Shadowforge Dwarves.
 
-
-
 ### Zul'Farrak (44-54)
   * `!` The Spider God
   * `!` Troll Temper
@@ -74,18 +72,18 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - Dustwallow Marsh - Dagun the Ravenous https://classic.wowhead.com/npc=2937/dagun-the-ravenous
     - Stranglethorn Vale - Mogh the Undying https://classic.wowhead.com/npc=1060/mogh-the-undying
 
-### Duskwood
-  * [ ] Nothing But The Truth
-    - Shadow Panther Heart: 5/5
-    - Mire Lore Fungus: 0/1
-    - Deepstrider Tumor: 0/1, Locations: Desolace
-
 ### Tanaris
   * Stoley's Shipment
-  * Tanaris Field Sampling https://classicdb.ch/?quest=654
+  * -- Tanaris Field Sampling https://classicdb.ch/?quest=654
     - 🍎 `Field Testing Kit`
 
 ***
+
+### Duskwood
+  * [x] Nothing But The Truth
+    - Shadow Panther Heart: 5/5
+    - Mire Lore Fungus: 0/1
+    - Deepstrider Tumor: 0/1, Locations: Desolace
 
 ### Undercity
   * [x] To Steal From Thieves
