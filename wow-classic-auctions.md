@@ -28,7 +28,7 @@
 * 🏅 Recipe: Roast Raptor
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
   - buy: 50 silver
-  - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2
+  - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper
 
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver
@@ -41,6 +41,7 @@
 * Recipe: Rockscale Cod
   - `Booty Bay - Kelsey Yance <Cook>`
   - buy: 22 silver
+  - sold: 33 silver 64 copper
 
 ### Leatherworking
 
