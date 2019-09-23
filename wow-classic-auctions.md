@@ -4,6 +4,10 @@
   - buy: 1 gold
   - sold
 
+* 🏅 Recipe: Crispy Bat Wing
+  - buy: 25 copper
+  - sold: 28 silver 50 copper
+
 * 🏅 Recipe: Smoked Sagefish
   - `Revantusk Village - Otho Moji'ko <Cooking Supplier>`
   - buy: 5 silver
