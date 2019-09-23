@@ -7,7 +7,7 @@
   - Phase Shift
 
 * Voidwalker
-  - Consume Shadows - Rank 3 []4
+  - Consume Shadows - Rank 4
   - Sacrifice - Rank 4
   - Suffering - Rank 2
   - Torment - Rank 4
