@@ -8,6 +8,9 @@
   - buy: 25 copper
   - sold: 28 silver 50 copper
 
+* Recipe: Smoked Bear Meat
+  - sold: 28 silver 86 copper
+
 * 🏅 Recipe: Smoked Sagefish
   - `Revantusk Village - Otho Moji'ko <Cooking Supplier>`
   - buy: 5 silver
