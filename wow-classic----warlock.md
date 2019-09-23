@@ -20,6 +20,6 @@
 
 * Felhunter
   - Devour Magic - Rank 2
+  - Paranoia
   - Spell Lock - Rank 1
   - Tainted Blood - Rank 2
-  - [] Paranoia
