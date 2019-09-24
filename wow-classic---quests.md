@@ -34,7 +34,7 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
   * `!` Divino-matic Rod
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
-  * `!` Gahz'rilla
+  * [ ] Gahz'rilla
     - quest starts and ends in Thousand Needles and has objectives in Zul'Farrak
 
 ### Maraudon (46-55)
