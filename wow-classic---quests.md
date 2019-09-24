@@ -55,17 +55,3 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - Requires level 38, and requires you to do the quest chain starting with  Pool of Tears from Fel'zerul in Stonard. The Fetish of Hakkar drops from any Atal'ai Elites inside and outside the dungeon.
   * Zapper Fuel
     - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
-
-### Undercity
-  * [x] Lines of Communication
-    - Locations: Hinterlands
-  * [x] The Star, the Hand and the Heart (Elite)
-    - 🍎 `Bel'dugur's Note`
-    - Alterac Mountains - Grel'borg the Miser https://classic.wowhead.com/npc=2417/grelborg-the-miser
-    - Dustwallow Marsh - Dagun the Ravenous https://classic.wowhead.com/npc=2937/dagun-the-ravenous
-    - Stranglethorn Vale - Mogh the Undying https://classic.wowhead.com/npc=1060/mogh-the-undying
-
-### Tanaris
-  * Stoley's Shipment
-  * -- Tanaris Field Sampling https://classicdb.ch/?quest=654
-    - 🍎 `Field Testing Kit`
