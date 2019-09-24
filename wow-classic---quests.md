@@ -23,14 +23,19 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - Requires level 30, Shareable. Starts from Rigglefuzz in the Badlands and requires you to loot Power Stones from Shadowforge Dwarves.
 
 ### Zul'Farrak (44-54)
-  * `!` The Spider God
+  * [ ] The Spider God
   * `!` Troll Temper
+    - quest starts and ends in Tanaris.
   * `!` Scarab Shells
+    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
   * [ ] Tiara of the Deep
-     - [x] Tabetha's Task
+    - [x] Tabetha's Task
   * `!` The Prophecy of Mosh'aru
+    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
   * `!` Divino-matic Rod
+    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
   * `!` Gahz'rilla
+    - quest starts and ends in Thousand Needles and has objectives in Zul'Farrak
 
 ### Maraudon (46-55)
   * [ ] Shadowshard Fragments
@@ -52,7 +57,7 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
 
 ### Undercity
-  * [ ] Lines of Communication
+  * [x] Lines of Communication
     - Locations: Hinterlands
   * [x] The Star, the Hand and the Heart (Elite)
     - 🍎 `Bel'dugur's Note`
