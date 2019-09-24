@@ -6,7 +6,7 @@
 
 * 🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
-  - sold: 28 silver 50 copper
+  - sold: 28 silver 50 copper, 38 silver
 
 * Recipe: Smoked Bear Meat
   - sold: 28 silver 86 copper
