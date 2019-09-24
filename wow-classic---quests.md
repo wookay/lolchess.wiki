@@ -1,25 +1,15 @@
-### RFD - Razorfen Downs (40-50)
-  * [ ] Scourge of the Downs
-    - 🍎 `Belnistraz's Oathstone`
-    - If you agree to aid Belnistrasz, speak with him again and hand the Oathstone he gave you back to him.
-Belnistrasz's Oathstone (Provided)
-  * [x] Bring the End
-    - Requires level 37
-    - quest starts and ends in Undercity and has objectives in Razorfen Downs.
-  * [x] An Unholy Alliance
-  * [x] Extinguishing the Idol
-    - Escort Belnistrasz to the Quilboar's idol in Razorfen Downs.
-  * [x] A Host of Evil
-    - Start: Myriam Moonsinger, End: Myriam Moonsinger
-
 ### Uldaman (35-45)
   * [x] Reclaimed Treasures
     - Requires level 33, Shareable. Starts from Patrick Garrett in Undercity and requires you to loot Garrett Family Chest. Rewards:  Energized Stone Circle,  Duracin Bracers,  Everlast Boots
-  * [ ] Uldaman Reagent Run
+  * [x] Uldaman Reagent Run
     - Magenta Fungus Cap: 0/12
     - Requires level 36, Shareable if prerequisite quest  `Badlands Reagent Run` is completed by other player. Started by Jarkal Mossmeld in Kargath and requires you to loot  Magenta Fungus Cap.
 Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands Reagent Run II which teaches you how to make  Restorative Potion.
   * [ ] Necklace Recovery, Take 2
+  * [ ] Find the Gems and Power Source
+      - [ ] The ruby has been stashed in a barricaded Shadowforge area.
+      - [ ] The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.
+      - [x] The sapphire has been claimed by Grimlok, the trogg leader.
     - find the corpse of the Paladin
     - Requires level 37 and starts from  Shattered Necklace dropped by Shadowforge or Shadowvault mobs, which is required to complete  Necklace Recovery from Dran Droffers. This is a long questline which ultimately rewards  Jarkal's Enhancing Necklace.
   * [x] Solution to Doom
@@ -78,6 +68,20 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - 🍎 `Field Testing Kit`
 
 ***
+
+### RFD - Razorfen Downs (40-50)
+  * [x] Scourge of the Downs
+    - 🍎 `Belnistraz's Oathstone`
+    - If you agree to aid Belnistrasz, speak with him again and hand the Oathstone he gave you back to him.
+Belnistrasz's Oathstone (Provided)
+  * [x] Bring the End
+    - Requires level 37
+    - quest starts and ends in Undercity and has objectives in Razorfen Downs.
+  * [x] An Unholy Alliance
+  * [x] Extinguishing the Idol
+    - Escort Belnistrasz to the Quilboar's idol in Razorfen Downs.
+  * [x] A Host of Evil
+    - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
 ### Duskwood
   * [x] Nothing But The Truth
