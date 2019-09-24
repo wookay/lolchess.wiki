@@ -1,9 +1,53 @@
+### SFK - Shadowfang Keep (20 - 30)
+  * [x] Arugal Must Die
+  * [x] Deathstalkers in Shadowfang
+  * [x] The Book of Ur
 
-***
+### BFD - Blackfathom Deeps (20 - 30)
+  * [x] Allegiance to the Old Gods
+    - Lorgus Jett slain: 0/1
+    - starts and ends Je'neu Sancrea in Ashenvale.
+  * [x] Amongst the Ruins
+    - Fathom Core: 0/1
+  * [x] The Essence of Aku'Mai
+    - Sapphire of Aku'Mai: 0/20
+  * [x] Baron Aquanis
+    - starts in Blackfathom Deeps and ends in Ashenvale.
+  * [x] Blackfathom Villainy
+    - starts in Blackfathom Deeps and ends in Thunder Bluff.
 
-### The Hinterlands
-  * [x] Grim Message
-    - 🍎 `Nimboya's Pike`
+### Gnomeregan (24-34)
+  * 🍎 `Goblin Transponder`
+  * [x] Rig Wars
+    - (requires level 25) can be picked up from Nogg in Orgrimmar. The  Thermaplugg's Safe Combination drops from Mekgineer Thermaplugg, and the  Rig Blueprints is contained in Thermaplugg's Safe, located on the north side of the Tinkers' Court. Notable Loot:  Civinad Robes,  Triprunner Dungarees,  Dual Reinforced Leggings
+  * [x] Chief Engineer Scooty
+    - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
+
+### RFK - Razorfen Kraul (30-40)
+  * ~~Blueleaf Tubers~~
+    - In Razorfen Kraul, use the 🍎 `Crate with Holes` to summon a Snufflenose Gopher, and use the 🍎 `Command Stick` on the gopher to make it search for Tubers.
+    - Bring 6 `Blueleaf Tubers`, the Snufflenose Command Stick and the Crate with Holes to Mebok Mizzyrix in Ratchet.
+  * `!` Willix the Importer
+    - Escort Willix the Importer out of Razorfen Kraul.
+  * [x] A Vengeful Fate
+    - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
+  * [x] Going, Going, Guano!
+    - Requires level 30
+    - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
+
+### SM - Scarlet Monastery
+  * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
+  * [x] Into The Scarlet Monastery
+    - Horde quest to defeat bosses in multiple wings, rewards  Sword of Omen,  Prophetic Cane, or  Dragon's Blood Necklace. Requires level 33, starts from Varimathras in Undercity.
+  * [x] Vorrel's Revenge
+    - This Horde quest takes you to **Scarlet Monastery graveyard**, rewarding  Mantle of Woe or  Grimsteel Cape and  Vorrel's Boots. Requires level 25, and starts from Vorrel Sengutz inside the Graveyard.
+      - Locations: Lake Lordamere
+  * ~~Compendium of the Fallen~~
+    - This Horde quest objective is `to loot a book` in **Scarlet Monastery library's Athenaeum**, rewarding  Vile Protector,  Forcestone Buckler or  Omega Orb. Requires level 29 and starts from Sage Truthseeker in Thunder Bluff. **This quest is not available to the Undead race**.
+  * [x] Test of Lore
+    - This Horde quest is part of a long series which ultimately rewards  Windstorm Hammer or  Dancing Flame. It requires level 25, and the first quest in the chain starts from Dorn Plainstalker in Thousand Needles.
+  * [x] Hearts of Zeal
+    - Horde quest from Master Apothecary Faranell in Undercity to collect 20  Heart of Zeal from mobs outside the instances.
 
 ### RFD - Razorfen Downs (40-50)
   * [x] Scourge of the Downs
@@ -19,6 +63,26 @@ Belnistrasz's Oathstone (Provided)
   * [x] A Host of Evil
     - Start: Myriam Moonsinger, End: Myriam Moonsinger
 
+***
+
+### Undercity
+  * [x] Lines of Communication
+    - Locations: Hinterlands
+  * [x] The Star, the Hand and the Heart (Elite)
+    - 🍎 `Bel'dugur's Note`
+    - Alterac Mountains - Grel'borg the Miser https://classic.wowhead.com/npc=2417/grelborg-the-miser
+    - Dustwallow Marsh - Dagun the Ravenous https://classic.wowhead.com/npc=2937/dagun-the-ravenous
+    - Stranglethorn Vale - Mogh the Undying https://classic.wowhead.com/npc=1060/mogh-the-undying
+
+### Tanaris
+  * Stoley's Shipment
+  * -- Tanaris Field Sampling https://classicdb.ch/?quest=654
+    - 🍎 `Field Testing Kit`
+
+### The Hinterlands
+  * [x] Grim Message
+    - 🍎 `Nimboya's Pike`
+
 ### Duskwood
   * [x] Nothing But The Truth
     - Shadow Panther Heart: 5/5
@@ -28,20 +92,6 @@ Belnistrasz's Oathstone (Provided)
 ### Undercity
   * [x] To Steal From Thieves
     - Locations: Arathi Highlands, 36 level
-
-### SM - Scarlet Monastery
-  * GY - Graveyard (26+), LIB - Library (29+), ARM - Armory (32+), CATH - Cathedral (35+)
-  * [x] Into The Scarlet Monastery
-    - Horde quest to defeat bosses in multiple wings, rewards  Sword of Omen,  Prophetic Cane, or  Dragon's Blood Necklace. Requires level 33, starts from Varimathras in Undercity.
-  * [x] Vorrel's Revenge
-    - This Horde quest takes you to **Scarlet Monastery graveyard**, rewarding  Mantle of Woe or  Grimsteel Cape and  Vorrel's Boots. Requires level 25, and starts from Vorrel Sengutz inside the Graveyard.
-      - Locations: Lake Lordamere
-  * ~~Compendium of the Fallen~~
-    - This Horde quest objective is `to loot a book` in **Scarlet Monastery library's Athenaeum**, rewarding  Vile Protector,  Forcestone Buckler or  Omega Orb. Requires level 29 and starts from Sage Truthseeker in Thunder Bluff. **This quest is not available to the Undead race**.
-  * [x] Test of Lore
-    - This Horde quest is part of a long series which ultimately rewards  Windstorm Hammer or  Dancing Flame. It requires level 25, and the first quest in the chain starts from Dorn Plainstalker in Thousand Needles.
-  * [x] Hearts of Zeal
-    - Horde quest from Master Apothecary Faranell in Undercity to collect 20  Heart of Zeal from mobs outside the instances.
 
 ### Orgrimmar
   * [x] The Burning of Spirits
@@ -90,28 +140,9 @@ Belnistrasz's Oathstone (Provided)
     - Steelsnap's Rib: 0/1
     * The hyena Steelsnap roams the Thousand Needles, south of the Barrens. He is a tyrant, attracting other hyenas to him and spreading fear and bloodshed among more peaceful beasts.
 
-### RFK - Razorfen Kraul (30-40)
-  * ~~Blueleaf Tubers~~
-    - In Razorfen Kraul, use the 🍎 `Crate with Holes` to summon a Snufflenose Gopher, and use the 🍎 `Command Stick` on the gopher to make it search for Tubers.
-    - Bring 6 `Blueleaf Tubers`, the Snufflenose Command Stick and the Crate with Holes to Mebok Mizzyrix in Ratchet.
-  * `!` Willix the Importer
-    - Escort Willix the Importer out of Razorfen Kraul.
-  * [x] A Vengeful Fate
-    - quest starts and ends in Thunder Bluff and has objectives in Razorfen Kraul.
-  * [x] Going, Going, Guano!
-    - Requires level 30
-    - quest starts and ends in Undercity and has objectives in Razorfen Kraul.
-
 ### Thousand Needles
   * [x] SM - Test of Lore
   * [x] Family Tree
-
-### Gnomeregan (24-34)
-  * 🍎 `Goblin Transponder`
-  * [x] Rig Wars
-    - (requires level 25) can be picked up from Nogg in Orgrimmar. The  Thermaplugg's Safe Combination drops from Mekgineer Thermaplugg, and the  Rig Blueprints is contained in Thermaplugg's Safe, located on the north side of the Tinkers' Court. Notable Loot:  Civinad Robes,  Triprunner Dungarees,  Dual Reinforced Leggings
-  * [x] Chief Engineer Scooty
-    - (requires level 25 and for  Rig Wars to have been started) can be picked up from Sovik in Orgrimmar, and leads to Gnomer-gooooone!. The  Goblin Transponder, awarded upon the questline's completion, will allow Horde players to teleport to Gnomeregan from Booty Bay in Stranglethorn Vale.
 
 ### Desolace
   * [x] Catch of the Day
@@ -125,21 +156,3 @@ Belnistrasz's Oathstone (Provided)
   * [x] Elixir of Agony
     - bring 🦴 `Mudsnout Mixture`
     - buy `Strong Troll's Blood Potion`: 0/1
-
-### BFD - Blackfathom Deeps (20 - 30)
-  * [x] Allegiance to the Old Gods
-    - Lorgus Jett slain: 0/1
-    - starts and ends Je'neu Sancrea in Ashenvale.
-  * [x] Amongst the Ruins
-    - Fathom Core: 0/1
-  * [x] The Essence of Aku'Mai
-    - Sapphire of Aku'Mai: 0/20
-  * [x] Baron Aquanis
-    - starts in Blackfathom Deeps and ends in Ashenvale.
-  * [x] Blackfathom Villainy
-    - starts in Blackfathom Deeps and ends in Thunder Bluff.
-
-### SFK - Shadowfang Keep (20 - 30)
-  * [x] Arugal Must Die
-  * [x] Deathstalkers in Shadowfang
-  * [x] The Book of Ur
