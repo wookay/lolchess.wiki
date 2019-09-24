@@ -51,12 +51,10 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
   * Zapper Fuel
     - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
 
-### The Hinterlands
-  * [ ] Grim Message
-    - 🍎 `Nimboya's Pike`
-
 ### Undercity
-  * The Star, the Hand and the Heart (Elite)
+  * [ ] Lines of Communication
+    - Locations: Hinterlands
+  * [x] The Star, the Hand and the Heart (Elite)
     - 🍎 `Bel'dugur's Note`
     - Alterac Mountains - Grel'borg the Miser https://classic.wowhead.com/npc=2417/grelborg-the-miser
     - Dustwallow Marsh - Dagun the Ravenous https://classic.wowhead.com/npc=2937/dagun-the-ravenous
@@ -68,6 +66,10 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - 🍎 `Field Testing Kit`
 
 ***
+
+### The Hinterlands
+  * [x] Grim Message
+    - 🍎 `Nimboya's Pike`
 
 ### RFD - Razorfen Downs (40-50)
   * [x] Scourge of the Downs
