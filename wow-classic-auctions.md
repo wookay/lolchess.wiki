@@ -76,6 +76,9 @@
 * 🆖 Pattern: Red Woolen Bag
   - buy: 5 silver
 
+* Pattern: Red Linen Bag
+  - sold: 28 silver 74 copper
+
 * Pattern: Crimson Silk Cloak
   - buy: 12 silver
   - sold: 13 silver 43 copper
