@@ -6,10 +6,10 @@
     - Requires level 36, Shareable if prerequisite quest  `Badlands Reagent Run` is completed by other player. Started by Jarkal Mossmeld in Kargath and requires you to loot  Magenta Fungus Cap.
 Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands Reagent Run II which teaches you how to make  Restorative Potion.
   * [ ] Necklace Recovery, Take 2
-  * [ ] Find the Gems and Power Source
-      - [ ] The ruby has been stashed in a barricaded Shadowforge area.
-      - [ ] The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.
-      - [x] The sapphire has been claimed by Grimlok, the trogg leader.
+     * [ ] Find the Gems and Power Source
+       - [ ] The ruby has been stashed in a barricaded Shadowforge area.
+       - [ ] The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.
+       - [x] The sapphire has been claimed by Grimlok, the trogg leader.
     - find the corpse of the Paladin
     - Requires level 37 and starts from  Shattered Necklace dropped by Shadowforge or Shadowvault mobs, which is required to complete  Necklace Recovery from Dran Droffers. This is a long questline which ultimately rewards  Jarkal's Enhancing Necklace.
   * [x] Solution to Doom
