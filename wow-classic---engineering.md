@@ -28,7 +28,7 @@ Level up to 225 skill with  Hi-Impact Mithril Slugs (requires 15  Mithril Bar an
   - Knaz Blunderflame <Engineering Supplies>
   - This NPC can be found in Stranglethorn Vale .
 
-* Deadly Blunderbuss
+* 🏅 Deadly Blunderbuss
   - Copper Tube: 2, Handful of Copper Bolts: 4, Wooden Stock: 1, Medium Leather: 2
 
 * Crafted Light Shot
