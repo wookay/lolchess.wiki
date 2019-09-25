@@ -39,3 +39,5 @@ Level up to 225 skill with  Hi-Impact Mithril Slugs (requires 15  Mithril Bar an
 
 * Rough Blasting Powder
   - Rough Stone: 1
+
+Visit your trainer Roxxik in Orgrimmar or Springspindle Fizzlegear in Ironforge then learn Expert Engineering.
