@@ -64,7 +64,7 @@
 
 * Pattern: Icy Cloak
   - buy: 15 silver
-  - sold: 19 silver 72 copper, 24 silver 47 copper
+  - sold: 19 silver 72 copper, 24 silver 47 copper, 25 silver 91 copper
 
 * Pattern: Enchanted Mageweave Pouch
   - buy: 54 silver
