@@ -36,3 +36,10 @@ Once there, Nat Pagle will ask you to catch 4 rare fish. You can only catch thes
  Sar'theris Striker: located in Desolace around 25, 77, at Sar'theris Strand south of Shadowprey Village
  Savage Coast Blue Sailfin: located in Stranglethorn Vale around 33, 32, on the Savage Coast to the south of Grom'gol Base Camp
 Once you head to the approximate location for each fish, it shouldn't be too difficult to catch each quest item. There won't be any specific pool or wreckage to fish in, just make sure you're in the right spot.
+
+### Artisan Engineering Trainer
+You can train Artisan Engineering at level 35 with 200 Engineering Skill.
+
+Buzzek Bracketswing <Master Engineer> is located in Gadgetzan, Tanaris, outside the Inn next to the mailbox. He is the neutral Artisan Blacksmithing trainer for both Alliance and Horde.
+
+He will also train several powerful schematics, such as  Green Lens which is considered pre-raid Best in Slot by many roles such as Balance Druid, Holy Paladin, Mage, Healing Priest, and Shadow Priest.
