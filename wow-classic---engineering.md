@@ -1,3 +1,7 @@
+Schematic: Accurate Scope
+Mazk Snipeshot <Engineering Supplies>
+This NPC can be found in Stranglethorn Vale .
+
 * Crafted Light Shot
   - Rough Blasting Powder 0/1
   - Copper Bar 0/1
