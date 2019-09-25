@@ -30,7 +30,7 @@ Level up to 225 skill with  Hi-Impact Mithril Slugs (requires 15  Mithril Bar an
 
 * 🏅 Deadly Blunderbuss
   - Copper Tube: 2, Handful of Copper Bolts: 4, Wooden Stock: 1, Medium Leather: 2
-  - sold: 49 silver 71 copper x2
+  - sold: 49 silver 71 copper x3
 
 * Crafted Light Shot
   - Rough Blasting Powder: 1, Copper Bar: 1
