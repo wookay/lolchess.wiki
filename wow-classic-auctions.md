@@ -4,9 +4,9 @@
   - buy: 1 gold
   - sold
 
-* 🏅 Recipe: Crispy Bat Wing
+* 🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
-  - sold: 28 silver 50 copper, 38 silver
+  - sold: 28 silver 50 copper, 38 silver, 95 silver
 
 * Recipe: Smoked Bear Meat
   - sold: 28 silver 86 copper
@@ -142,7 +142,7 @@
 
 * Formula: Enchant Bracer - Lesser Deflection
   - buy: 30 silver
-  - sold: 39 silver 48 copper
+  - sold: 39 silver 48 copper, 47 silver 19 copper
 
 ### Cage
 
