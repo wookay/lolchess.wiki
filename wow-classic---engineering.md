@@ -1,3 +1,4 @@
+```
 Level up to 40 skill with  Rough Blasting Powder (requires at least 39  Rough Stone).
 Level up to 50 skill with  Handful of Copper Bolts (requires at least 10  Copper Bar).
 Level up to 51 skill with  Arclight Spanner (requires 6  Copper Bar).
@@ -16,6 +17,7 @@ Level up to 195 skill with  Big Iron Bomb (requires 15  Iron Bar, 15  Heavy Blas
 Level up to 205 skill with  Mithril Tube (requires 30  Mithril Bar).
 Level up to 210 skill with  Unstable Trigger (requires 5  Mithril Bar, 5  Mageweave Cloth, and 5  Solid Blasting Powder).
 Level up to 225 skill with  Hi-Impact Mithril Slugs (requires 15  Mithril Bar and 15  Solid Blasting Powder).
+```
 
 * Schematic: Accurate Scope
   - Reagents: Bronze Tube, Jade, Citrine
