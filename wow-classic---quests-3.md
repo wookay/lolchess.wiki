@@ -4,14 +4,16 @@
    - 🍎 `Sign of the Earth`
 
 ### Tanaris
- * [ ] Find OOX-17/TN!
+ * [x] Find OOX-17/TN!
    - 🍎 `OOX-17/TN Distress Beacon`
- * [ ] Screecher Spirits
+ * [x] Screecher Spirits
    - 🍎 `Yeh'kinya's Bramble`
    - Locations: Feralas
 
 ### Feralas
- * [ ] Gordunni Cobalt
+ * [ ] Testing the Vessel
+  - 🍎 `Wildkin Muisek Vessel`
+ * [x] Gordunni Cobalt
   - 🍎 `Orwin's Shovel`
- * [ ] A Shrunken Head
+ * [x] A Shrunken Head
   - 🍎 `A Shrunken Head`
