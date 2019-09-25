@@ -8,3 +8,7 @@
  * [ ] Screecher Spirits
    - 🍎 `Yeh'kinya's Bramble`
    - Locations: Feralas
+
+### Feralas
+ * [ ] Gordunni Cobalt
+  - 🍎 `Orwin's Shovel`
