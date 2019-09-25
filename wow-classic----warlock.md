@@ -2,7 +2,7 @@
 
 * Imp
   - Blood Pack - Rank 4
-  - Fire Shield - Rank 3
+  - Fire Shield - Rank 4
   - Firebolt - Rank 5
   - Phase Shift
 
@@ -13,7 +13,7 @@
   - Torment - Rank 4
 
 * Succubus
-  - Lash of Pain - Rank 3
+  - Lash of Pain - Rank 4
   - Lesser Invisibility
   - Seduction
   - Soothing Kiss - Rank 2
