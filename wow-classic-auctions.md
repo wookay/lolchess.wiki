@@ -5,6 +5,7 @@
   - sold
 
 * Recipe: Roasted Kodo Meat
+  - sold: 47 silver 86 copper
 
 * 🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
@@ -41,7 +42,7 @@
 
 * 🏅 Recipe: Curiously Tasty Omelet
   - buy: 16 silver
-  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper
+  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper, 78 silver 40 copper
 
 * Recipe: Rockscale Cod
   - `Booty Bay - Kelsey Yance <Cook>`
