@@ -1,4 +1,5 @@
 * Schematic: Accurate Scope
+  - Reagents: Bronze Tube, Jade, Citrine
   - Mazk Snipeshot <Engineering Supplies>
   - This NPC can be found in Stranglethorn Vale .
 
