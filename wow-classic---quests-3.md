@@ -11,6 +11,8 @@
    - Locations: Feralas
 
 ### Feralas
+ * [ ] The Mark of Quality
+  - 🍎 `Thick Yeti Hide` 3/10
  * [ ] Testing the Vessel
   - 🍎 `Wildkin Muisek Vessel`
  * [x] Gordunni Cobalt
