@@ -1,3 +1,4 @@
+
 ### Badlands
  * [ ] Broken Alliances (Elite)
    - 🍎 `Sign of the Earth`
@@ -12,3 +13,5 @@
 ### Feralas
  * [ ] Gordunni Cobalt
   - 🍎 `Orwin's Shovel`
+ * [ ] A Shrunken Head
+  - 🍎 `A Shrunken Head`
