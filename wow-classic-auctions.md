@@ -9,7 +9,7 @@
 
 * 🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
-  - sold: 28 silver 50 copper, 38 silver, 95 silver
+  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper
 
 * Recipe: Smoked Bear Meat
   - sold: 28 silver 86 copper
@@ -34,7 +34,7 @@
 * 🏅 Recipe: Roast Raptor
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
   - buy: 50 silver
-  - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper
+  - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper, 61 silver 59 copper
 
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver
