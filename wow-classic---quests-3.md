@@ -6,6 +6,10 @@
  * [ ] Seeping Corruption
    - 🍎 `Box of Empty Vials`
 
+### The Hinterlands
+ * [ ] Summoning Shadra (Elite)
+   - 🍎 `Gadrin's Parchment`
+
 ### Feralas
  * [ ] Testing the Vessel
   - 🍎 `Wildkin Muisek Vessel`
