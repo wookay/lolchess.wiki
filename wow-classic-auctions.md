@@ -38,7 +38,7 @@
 
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver
-  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper
+  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper
 
 * 🏅 Recipe: Curiously Tasty Omelet
   - buy: 16 silver
