@@ -1,14 +1,10 @@
-
 ### Badlands
  * [ ] Broken Alliances (Elite)
    - 🍎 `Sign of the Earth`
 
-### Tanaris
- * [x] Find OOX-17/TN!
-   - 🍎 `OOX-17/TN Distress Beacon`
- * [x] Screecher Spirits
-   - 🍎 `Yeh'kinya's Bramble`
-   - Locations: Feralas
+### Undercity
+ * [ ] Seeping Corruption
+   - 🍎 `Box of Empty Vials`
 
 ### Feralas
  * [ ] Testing the Vessel
@@ -19,3 +15,12 @@
   - 🍎 `Orwin's Shovel`
  * [x] A Shrunken Head
   - 🍎 `A Shrunken Head`
+
+***
+
+### Tanaris
+ * [x] Find OOX-17/TN!
+   - 🍎 `OOX-17/TN Distress Beacon`
+ * [x] Screecher Spirits
+   - 🍎 `Yeh'kinya's Bramble`
+   - Locations: Feralas
