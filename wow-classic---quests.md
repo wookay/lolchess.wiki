@@ -30,7 +30,7 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     -> Summoning Shadra
   * [x] Troll Temper
     - quest starts and ends in Tanaris.
-  * [ ] Scarab Shells
+  * [x] Scarab Shells -> Thistleshrub Valley
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
   * [ ] Tiara of the Deep
     - [x] Tabetha's Task
