@@ -8,6 +8,15 @@
 https://www.italki.com/article/154/lol-lmfao-wtf-figuring-out-english-internet-slang-and-texting-language
 
 ```
+
+ ROFL:ROFL:ROFL:ROFL
+         _^___
+ L    __/   [] \
+LOL===__        \
+ L      \________]
+         I   I
+        --------/
+
 1. lol – Laughing out loud
 
 “lol” is probably the most famous and commonly used internet slang expression. It is often used in response to someone saying something funny or when you are joking around. Just by adding “lol”, one can give off a lighthearted or joking vibe. It is sometimes hard to convey things like sarcasm when talking on the internet, which is where using “lol” can come in handy. By adding “lol”, a comment or sentence becomes significantly less serious and it can help the reader realize that what is being said is likely a joke. You don’t have to literally laugh out loud to use “lol”; you will find that some people use it at almost any occasion (even instead of punctuation).
