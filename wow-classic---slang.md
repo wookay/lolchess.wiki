@@ -2,8 +2,7 @@
   * ty - thank you
   * tc - take care
   * gl - good luck
-
-
+  * PST is an acronym for Please Send Tell.
 
 https://www.italki.com/article/154/lol-lmfao-wtf-figuring-out-english-internet-slang-and-texting-language
 
