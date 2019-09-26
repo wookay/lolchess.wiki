@@ -16,7 +16,7 @@
   - Lash of Pain - Rank 4
   - Lesser Invisibility
   - Seduction
-  - Soothing Kiss - Rank 2 []3
+  - Soothing Kiss - Rank 3
 
 * Felhunter
   - Devour Magic - Rank 3
