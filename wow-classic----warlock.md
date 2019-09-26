@@ -16,10 +16,10 @@
   - Lash of Pain - Rank 4
   - Lesser Invisibility
   - Seduction
-  - Soothing Kiss - Rank 2
+  - Soothing Kiss - Rank 2 []3
 
 * Felhunter
-  - Devour Magic - Rank 2
+  - Devour Magic - Rank 3
   - Paranoia
   - Spell Lock - Rank 1
   - Tainted Blood - Rank 2
