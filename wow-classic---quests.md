@@ -26,7 +26,8 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - Requires level 30, Shareable. Starts from Rigglefuzz in the Badlands and requires you to loot Power Stones from Shadowforge Dwarves.
 
 ### Zul'Farrak (44-54)
-  * [ ] The Spider God
+  * [x] The Spider God
+    -> Summoning Shadra
   * [x] Troll Temper
     - quest starts and ends in Tanaris.
   * [ ] Scarab Shells
