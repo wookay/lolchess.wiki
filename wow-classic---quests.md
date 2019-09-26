@@ -32,11 +32,11 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - quest starts and ends in Tanaris.
   * [x] Scarab Shells -> Thistleshrub Valley
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
-  * [ ] Tiara of the Deep
+  * [x] Tiara of the Deep
     - [x] Tabetha's Task
-  * [ ] The Prophecy of Mosh'aru
-    - 🍎 First Mosh'aru Tablet: 1/1
-    - [ ] Second
+  * [x] The Prophecy of Mosh'aru -> The Ancient Egg
+    - [x] 🍎 First Mosh'aru Tablet: 1/1
+    - [x] Second
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
   * [x] Divino-matic Rod
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
