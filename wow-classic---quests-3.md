@@ -20,9 +20,9 @@
  * [x] A Shrunken Head
   - 🍎 `A Shrunken Head`
 
-***
-
 ### Tanaris
+ * [ ] Gadgetzan Water Survey
+   - 🍎 `Untapped Dowsing Widget`
  * [x] Find OOX-17/TN!
    - 🍎 `OOX-17/TN Distress Beacon`
  * [x] Screecher Spirits
