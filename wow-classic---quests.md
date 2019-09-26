@@ -27,15 +27,17 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
 
 ### Zul'Farrak (44-54)
   * [ ] The Spider God
-  * [ ] Troll Temper
+  * [x] Troll Temper
     - quest starts and ends in Tanaris.
   * [ ] Scarab Shells
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
   * [ ] Tiara of the Deep
     - [x] Tabetha's Task
   * [ ] The Prophecy of Mosh'aru
+    - 🍎 First Mosh'aru Tablet: 1/1
+    - [ ] Second
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
-  * [ ] Divino-matic Rod
+  * [x] Divino-matic Rod
     - quest starts and ends in Tanaris and has objectives in Zul'Farrak
   * [ ] Gahz'rilla
     - quest starts and ends in Thousand Needles and has objectives in Zul'Farrak
