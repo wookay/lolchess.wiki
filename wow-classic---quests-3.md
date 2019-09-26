@@ -21,7 +21,7 @@
   - 🍎 `A Shrunken Head`
 
 ### Tanaris
- * [ ] Gadgetzan Water Survey
+ * `!` Gadgetzan Water Survey
    - 🍎 `Untapped Dowsing Widget`
  * [x] Find OOX-17/TN!
    - 🍎 `OOX-17/TN Distress Beacon`
