@@ -4,8 +4,8 @@
   - buy: 1 gold
   - sold
 
-* Recipe: Roasted Kodo Meat
-  - sold: 47 silver 86 copper
+* 🏅 Recipe: Roasted Kodo Meat
+  - sold: 47 silver 86 copper, 57 silver 36 copper
 
 * 🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
