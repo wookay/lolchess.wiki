@@ -35,7 +35,21 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - Requires level 38, and requires you to do the quest chain starting with  Pool of Tears from Fel'zerul in Stonard. The Fetish of Hakkar drops from any Atal'ai Elites inside and outside the dungeon.
   * Zapper Fuel
     - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
-
+sts
+  * [ ] Into the Depths
+    - Requires level 46, and requires the breadcrumb  The Sunken Temple to be complete. When you enter the instance, go right down the stairs, killing worms and lurkers as you go. At the end of the corridor, there will be an alter with two snakes that you click on to turn in the quest. Click it again for the follow up quest below.
+ * [ ] Secret of the Circle
+    - Requires level 46 and completion of  Into the Depths. You must now kill Atal'alarion which requires activating the snake shrines in a certain order.
+Rewards:  Hakkari Urn
+ * `!` Jammal'an the Prophet
+    - Requires level 38, starts from Atal'ai Exile in the Hinterlands. Kill the boss Jammal'an the Prophet.
+    - Rewards:  Rainstrider Leggings or  Helm of Exile
+ * `!` The Essence of Eranikus
+    - Requires level 44, starts from  Essence of Eranikus which is a drop from Shade of Eranikus.
+    - Rewards:  Chained Essence of Eranikus. Note, if you keep going with the quest, you lose the cool trinket!
+ * `!` The God Hakkar
+    - Requires level 40, and part of a long chain starting with  Screecher Spirits from Yeh'kinya. This quest will also take you to Zul'Farrak and Jintha'Alor.
+    - Rewards:  Avenguard Helm,  Lifeforce Dirk,  Gemburst Circlet
 
 ### Blackrock Depths (52-60)
 ### Lower Blackrock Spire (55-60)
