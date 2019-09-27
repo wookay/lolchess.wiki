@@ -9,12 +9,16 @@
 
 * 🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
-  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver
+  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
   - buy: 50 silver
   - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper, 61 silver 59 copper x2
+
+* 🏅 Recipe: Curiously Tasty Omelet
+  - buy: 16 silver
+  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper, 78 silver 40 copper, 87 silver 90 copper
 
 * Recipe: Smoked Bear Meat
   - sold: 28 silver 86 copper
@@ -39,10 +43,6 @@
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver
   - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper
-
-* 🏅 Recipe: Curiously Tasty Omelet
-  - buy: 16 silver
-  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper, 78 silver 40 copper
 
 * Recipe: Rockscale Cod
   - `Booty Bay - Kelsey Yance <Cook>`
