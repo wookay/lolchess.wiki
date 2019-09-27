@@ -55,9 +55,9 @@
   - buy: 18 silver
   - sold: 50 silver 50 copper
 
-* 🆖 Pattern: Earthen Leather Shoulders
+* 🏅 Pattern: Earthen Leather Shoulders
   - buy: 20 silver
-  - sold: 29 silver 50 copper, 26 silver 75 copper
+  - sold: 29 silver 50 copper, 26 silver 75 copper, 41 silver
 
 - Pattern: Barbaric Leggings
   - buy: 6 silver 50 copper
