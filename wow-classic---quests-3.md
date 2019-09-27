@@ -1,5 +1,5 @@
 ### Badlands
- * [ ] Broken Alliances (Elite)
+ * [ ] Broken Alliances (Elite 50)
    - 🍎 `Sign of the Earth`
 
 ### Undercity
