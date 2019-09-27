@@ -1,3 +1,7 @@
+### RFC - Ragefire Chasm (13-18)
+
+### WC - Wailing Caverns (15-25)
+
 ### SFK - Shadowfang Keep (20 - 30)
   * [x] Arugal Must Die
   * [x] Deathstalkers in Shadowfang
