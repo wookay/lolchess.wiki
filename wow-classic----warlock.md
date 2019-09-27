@@ -3,13 +3,13 @@
 * Imp
   - Blood Pack - Rank 4
   - Fire Shield - Rank 4
-  - Firebolt - Rank 5
+  - Firebolt - Rank 6
   - Phase Shift
 
 * Voidwalker
   - Consume Shadows - Rank 4
-  - Sacrifice - Rank 4
-  - Suffering - Rank 2
+  - Sacrifice - Rank 4 []5
+  - Suffering - Rank 2 []3
   - Torment - Rank 4
 
 * Succubus
@@ -22,4 +22,4 @@
   - Devour Magic - Rank 3
   - Paranoia
   - Spell Lock - Rank 1
-  - Tainted Blood - Rank 2
+  - Tainted Blood - Rank 2 []3
