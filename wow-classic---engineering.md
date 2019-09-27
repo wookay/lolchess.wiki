@@ -1,3 +1,27 @@
+* 🏅 Deadly Blunderbuss
+  - Copper Tube: 2, Handful of Copper Bolts: 4, Wooden Stock: 1, Medium Leather: 2
+  - sold: 49 silver 71 copper x3, 43 silver 6 copper, 46 silver 86 copper
+
+* Schematic: Accurate Scope
+  - Reagents: Bronze Tube, Jade, Citrine
+  - Mazk Snipeshot <Engineering Supplies>
+  - This NPC can be found in Stranglethorn Vale .
+
+* Schematic: Deadly Scope
+  - Knaz Blunderflame <Engineering Supplies>
+  - This NPC can be found in Stranglethorn Vale .
+
+* Crafted Light Shot
+  - Rough Blasting Powder: 1, Copper Bar: 1
+
+* Rough Dynamite
+  - Rough Blasting Powder: 2, Linen Cloth: 1
+
+* Rough Blasting Powder
+  - Rough Stone: 1
+
+Visit your trainer Roxxik in Orgrimmar or Springspindle Fizzlegear in Ironforge then learn Expert Engineering.
+
 ```
 Level up to 40 skill with  Rough Blasting Powder (requires at least 39  Rough Stone).
 Level up to 50 skill with  Handful of Copper Bolts (requires at least 10  Copper Bar).
@@ -18,27 +42,3 @@ Level up to 205 skill with  Mithril Tube (requires 30  Mithril Bar).
 Level up to 210 skill with  Unstable Trigger (requires 5  Mithril Bar, 5  Mageweave Cloth, and 5  Solid Blasting Powder).
 Level up to 225 skill with  Hi-Impact Mithril Slugs (requires 15  Mithril Bar and 15  Solid Blasting Powder).
 ```
-
-* Schematic: Accurate Scope
-  - Reagents: Bronze Tube, Jade, Citrine
-  - Mazk Snipeshot <Engineering Supplies>
-  - This NPC can be found in Stranglethorn Vale .
-
-* Schematic: Deadly Scope
-  - Knaz Blunderflame <Engineering Supplies>
-  - This NPC can be found in Stranglethorn Vale .
-
-* 🏅 Deadly Blunderbuss
-  - Copper Tube: 2, Handful of Copper Bolts: 4, Wooden Stock: 1, Medium Leather: 2
-  - sold: 49 silver 71 copper x3, 43 silver 6 copper
-
-* Crafted Light Shot
-  - Rough Blasting Powder: 1, Copper Bar: 1
-
-* Rough Dynamite
-  - Rough Blasting Powder: 2, Linen Cloth: 1
-
-* Rough Blasting Powder
-  - Rough Stone: 1
-
-Visit your trainer Roxxik in Orgrimmar or Springspindle Fizzlegear in Ironforge then learn Expert Engineering.
