@@ -70,7 +70,7 @@ Belnistrasz's Oathstone (Provided)
     - Magenta Fungus Cap: 0/12
     - Requires level 36, Shareable if prerequisite quest  `Badlands Reagent Run` is completed by other player. Started by Jarkal Mossmeld in Kargath and requires you to loot  Magenta Fungus Cap.
 Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands Reagent Run II which teaches you how to make  Restorative Potion.
-   * [x] Find the Gems and Power Source -> Deliver the Gems (Orgrimmar)
+   * [x] Find the Gems and Power Source -> Deliver the Gems (Orgrimmar) -> Necklace Recovery, Take 3 (Kargath)
      * 🍎 `Bloodstained Journal`
      - [x] The ruby has been stashed in a barricaded Shadowforge area.
      - [x] The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.
