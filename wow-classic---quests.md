@@ -28,7 +28,7 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
   * `!` Corruption of Earth and Seed
     -  Requires level 45, Shareable. Starts and ends with Selendra (26, 77), located just south of Shadowprey Village, Desolace. You have to kill Princess Theradras, who is the last boss in the instance.
 
-### Temple of Atal'Hakkar (55-60)
+### Sunken Temple (55-60)
   * Pool of Tears
     - Requires level 46, starts from Witch Doctor Uzer'i in Feralas.
   * The Temple of Atal'Hakkar
