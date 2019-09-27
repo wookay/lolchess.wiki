@@ -41,7 +41,7 @@ sts
  * [ ] Secret of the Circle
     - Requires level 46 and completion of  Into the Depths. You must now kill Atal'alarion which requires activating the snake shrines in a certain order.
 Rewards:  Hakkari Urn
- * `!` Jammal'an the Prophet
+ * [ ] Jammal'an the Prophet
     - Requires level 38, starts from Atal'ai Exile in the Hinterlands. Kill the boss Jammal'an the Prophet.
     - Rewards:  Rainstrider Leggings or  Helm of Exile
  * `!` The Essence of Eranikus
