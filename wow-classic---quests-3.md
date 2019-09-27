@@ -31,7 +31,8 @@
  * [ ] Testing the Vessel (quest with Zapped Giants)
   - You kill a Owlbeast in HINTERLANDS, then target it and use the Wildkin Muisek Vessel on it. Then you'll recive a Wildkin Muisek
   - 🍎 `Wildkin Muisek Vessel`
- * `!` Zapped Giants
+ * [ ] Zapped Giants
+  - 🍎 `Zorbin's Ultra-Shrinker`
  * [x] The Mark of Quality
   - 🍎 `Thick Yeti Hide` 3/10
  * [x] Gordunni Cobalt
