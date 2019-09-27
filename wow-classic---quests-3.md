@@ -8,8 +8,9 @@
    - Location: Azshara
 
 ### The Hinterlands
- * [ ] Summoning Shadra (Elite) 55
+ * [ ] Summoning Shadra (Elite 55)
    - 🍎 `Gadrin's Parchment`
+ * [ ] The Ancient Egg (Elite 55)
 
 ### Thunder Bluff
  * [ ] Seeing What Happens
