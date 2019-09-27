@@ -5,6 +5,7 @@
 ### Undercity
  * [ ] Seeping Corruption
    - 🍎 `Box of Empty Vials`
+   - Location: Azshara
 
 ### The Hinterlands
  * [ ] Summoning Shadra (Elite)
