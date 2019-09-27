@@ -49,6 +49,9 @@
   - buy: 22 silver
   - sold: 33 silver 64 copper
 
+* Recipe: Slitherskin Mackerel
+  - sold: 20 silver 90 copper
+
 ### Leatherworking
 
 * Pattern: Barbaric Bracers
