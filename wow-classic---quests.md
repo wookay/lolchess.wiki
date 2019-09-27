@@ -5,10 +5,10 @@
     - Magenta Fungus Cap: 0/12
     - Requires level 36, Shareable if prerequisite quest  `Badlands Reagent Run` is completed by other player. Started by Jarkal Mossmeld in Kargath and requires you to loot  Magenta Fungus Cap.
 Rewards:  Restorative Potion, and for Alchemists, the follow-up quest  Badlands Reagent Run II which teaches you how to make  Restorative Potion.
-   * [ ] Find the Gems and Power Source
+   * [x] Find the Gems and Power Source -> Deliver the Gems (Orgrimmar)
      * 🍎 `Bloodstained Journal`
-     - [ ] The ruby has been stashed in a barricaded Shadowforge area.
-     - [ ] The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.
+     - [x] The ruby has been stashed in a barricaded Shadowforge area.
+     - [x] The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.
      - [x] 🍎 `Shattered Necklace Sapphire` The sapphire has been claimed by Grimlok, the trogg leader.
      - [x] 🍎 `Shattered Necklace Power Source`
     - find the corpse of the Paladin
@@ -20,7 +20,7 @@ Rewards  Doomsayer's Robe - note the negative stamina!
     - This NPC or object can be found in Uldaman.
     - Requires level 40. Interact with The Discs of Norgannon to hear ALL the lore, then the quest will pop up.
 Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater Mana Potion
-  * [ ] Power Stones
+  * [x] Power Stones
     - 🍎 `Dentrium Power Stone`: 4/8
     - 🍎 `An'Alleum Power Stone`: 4/8
     - Requires level 30, Shareable. Starts from Rigglefuzz in the Badlands and requires you to loot Power Stones from Shadowforge Dwarves.
