@@ -7,6 +7,10 @@
    - 🍎 `Box of Empty Vials`
    - Location: Azshara
 
+### Orgrimmar
+ * [ ] Betrayed (53)
+   - Location: Azshara
+
 ### The Hinterlands
  * [ ] Summoning Shadra (Elite 55)
    - 🍎 `Gadrin's Parchment`
