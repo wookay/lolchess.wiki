@@ -19,6 +19,11 @@
    - 🍎 `Miniature Platinum Discs`
 
 ### Feralas
+ * [ ] Natural Materials
+  - Splintered Log: 0/2
+  - Encrusted Minerals: 0/6
+  - Resilent Sinew: 0/20 (
+  - Metallic Fragments: 0/40
  * [ ] Testing the Vessel
   - 🍎 `Wildkin Muisek Vessel`
  * [x] The Mark of Quality
