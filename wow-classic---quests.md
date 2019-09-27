@@ -1,21 +1,3 @@
-### Zul'Farrak (44-54)
-  * [x] The Spider God
-    -> Summoning Shadra
-  * [x] Troll Temper
-    - quest starts and ends in Tanaris.
-  * [x] Scarab Shells -> Thistleshrub Valley
-    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
-  * [x] Tiara of the Deep
-    - [x] Tabetha's Task
-  * [x] The Prophecy of Mosh'aru -> The Ancient Egg
-    - [x] 🍎 First Mosh'aru Tablet: 1/1
-    - [x] Second
-    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
-  * [x] Divino-matic Rod
-    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
-  * [ ] Gahz'rilla
-    - 🍎 `Mallet of Zul'Farrak`
-    - quest starts and ends in Thousand Needles and has objectives in Zul'Farrak
 
 ### Maraudon (46-55)
   * [ ] Shadowshard Fragments
