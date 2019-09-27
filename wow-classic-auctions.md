@@ -145,7 +145,7 @@
 
 * Formula: Enchant Bracer - Lesser Deflection
   - buy: 30 silver
-  - sold: 39 silver 48 copper, 47 silver 19 copper
+  - sold: 39 silver 48 copper, 47 silver 19 copper, 42 silver 44 copper
 
 ### Cage
 
