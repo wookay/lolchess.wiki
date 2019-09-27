@@ -31,7 +31,7 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
 ### Sunken Temple (55-60)
   * Pool of Tears
     - Requires level 46, starts from in Swamp of Sorrows
-  * The Temple of Atal'Hakkar
+  * [ ] The Temple of Atal'Hakkar
     - Requires level 38, and requires you to do the quest chain starting with  Pool of Tears from Fel'zerul in Stonard. The Fetish of Hakkar drops from any Atal'ai Elites inside and outside the dungeon.
   * Zapper Fuel
     - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
