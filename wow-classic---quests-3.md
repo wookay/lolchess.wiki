@@ -10,6 +10,11 @@
  * [ ] Summoning Shadra (Elite)
    - 🍎 `Gadrin's Parchment`
 
+### Thunder Bluff
+ * [ ] Seeing What Happens
+   - Locations: Tanaris
+   - 🍎 `Miniature Platinum Discs`
+
 ### Feralas
  * [ ] Testing the Vessel
   - 🍎 `Wildkin Muisek Vessel`
