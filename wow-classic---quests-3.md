@@ -8,7 +8,7 @@
    - Location: Azshara
 
 ### The Hinterlands
- * [ ] Summoning Shadra (Elite)
+ * [ ] Summoning Shadra (Elite) 55
    - 🍎 `Gadrin's Parchment`
 
 ### Thunder Bluff
