@@ -7,7 +7,7 @@ Rewards  Zealous Shadowshard Pendant or  Prodigious Shadowshard Pendant
     - 🍎 `Coated Cerulean Vial`
     - Requires level 41, not shareable. Starts with Vark Battlescar (23, 70) located in Shadowprey Villiage, on the west shore of Desolace. Requires you to fill the  Coated Cerulean Vial outside of the Orange side of the instance, and then go inside to spawn the Noxxious Scion.
 Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
-  * `!` Corruption of Earth and Seed
+  * [ ] Corruption of Earth and Seed
     -  Requires level 45, Shareable. Starts and ends with Selendra (26, 77), located just south of Shadowprey Village, Desolace. You have to kill Princess Theradras, who is the last boss in the instance.
 
 ### Sunken Temple (55-60)
