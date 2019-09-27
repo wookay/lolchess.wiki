@@ -10,6 +10,7 @@
 ### The Hinterlands
  * [ ] Summoning Shadra (Elite 55)
    - 🍎 `Gadrin's Parchment`
+   * [ ] Swamp of Sorrows - The Atal'ai Exile
  * [ ] The Ancient Egg (Elite 55)
 
 ### Thunder Bluff
