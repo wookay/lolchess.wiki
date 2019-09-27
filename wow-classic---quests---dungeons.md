@@ -93,3 +93,22 @@ Rewards include the bag  Thawpelt Sack,  Superior Healing Potion, and  Greater M
     - 🍎 `Dentrium Power Stone`: 4/8
     - 🍎 `An'Alleum Power Stone`: 4/8
     - Requires level 30, Shareable. Starts from Rigglefuzz in the Badlands and requires you to loot Power Stones from Shadowforge Dwarves.
+
+### Zul'Farrak (44-54)
+  * [x] The Spider God
+    -> Summoning Shadra
+  * [x] Troll Temper
+    - quest starts and ends in Tanaris.
+  * [x] Scarab Shells -> Thistleshrub Valley
+    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
+  * [x] Tiara of the Deep
+    - [x] Tabetha's Task
+  * [x] The Prophecy of Mosh'aru -> The Ancient Egg
+    - [x] 🍎 First Mosh'aru Tablet: 1/1
+    - [x] Second
+    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
+  * [x] Divino-matic Rod
+    - quest starts and ends in Tanaris and has objectives in Zul'Farrak
+  * [x] Gahz'rilla
+    - 🍎 `Mallet of Zul'Farrak`
+    - quest starts and ends in Thousand Needles and has objectives in Zul'Farrak
