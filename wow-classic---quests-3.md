@@ -18,7 +18,7 @@
  * [ ] The Ancient Egg (Elite 55)
 
 ### Thunder Bluff
- * [ ] Seeing What Happens
+ * [x] Seeing What Happens
    - Locations: Tanaris
    - 🍎 `Miniature Platinum Discs`
 
