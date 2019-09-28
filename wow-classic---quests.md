@@ -19,8 +19,9 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - Requires level 38, and requires you to do the quest chain starting with  Pool of Tears from Fel'zerul in Stonard. The Fetish of Hakkar drops from any Atal'ai Elites inside and outside the dungeon.
     * [x] Pool of Tears -> The Atal'ai Exile -> Return to Fel'Zerul
       - Requires level 46, starts from in Swamp of Sorrows
-  * `!` Zapper Fuel
-    - `!` Larion and Muigin
+  * [ ] Zapper Fuel (Elite)
+    - 🍎 `Unloaded Zapper`
+    - [x] Larion and Muigin
        - Location: Un'Goro Crater
     - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
 sts
