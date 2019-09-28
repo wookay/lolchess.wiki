@@ -1,3 +1,8 @@
+https://classic.wowhead.com/quest=8419/an-imps-request
+Warlock ST Quest Chain
+As a  Warlock your ST quest chain begins with your class trainer in any major city. Pick up  An Imp's Request which requires you to bring a 🍎 `Felcloth` to Impsy in Felwood. Buy one of these off the auction house and head to Felwood.
+
+
 ### Demon
 
 * Imp
@@ -8,8 +13,8 @@
 
 * Voidwalker
   - Consume Shadows - Rank 4
-  - Sacrifice - Rank 4 []5
-  - Suffering - Rank 2 []3
+  - Sacrifice - Rank 5
+  - Suffering - Rank 3
   - Torment - Rank 4
 
 * Succubus
@@ -22,6 +27,4 @@
   - Devour Magic - Rank 3
   - Paranoia
   - Spell Lock - Rank 1
-  - Tainted Blood - Rank 2 []3
-
-
+  - Tainted Blood - Rank 3
