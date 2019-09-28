@@ -3,7 +3,7 @@
    - 🍎 `Sign of the Earth`
 
 ### Undercity
- * [ ] Seeping Corruption
+ * `!` Seeping Corruption
    - 🍎 `Box of Empty Vials`
    - Location: Azshara
 
