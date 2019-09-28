@@ -15,7 +15,7 @@
  * [ ] Summoning Shadra (Elite 55)
    - 🍎 `Gadrin's Parchment`
    * [x] Swamp of Sorrows - The Atal'ai Exile
- * [ ] The Ancient Egg (Elite 55)
+ * [ ] The Ancient Egg (Elite 50)
 
 ### Thunder Bluff
  * [x] Seeing What Happens
