@@ -10,7 +10,7 @@ Rewards  Zealous Shadowshard Pendant or  Prodigious Shadowshard Pendant
 Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
   * [x] Corruption of Earth and Seed
     -  Requires level 45, Shareable. Starts and ends with Selendra (26, 77), located just south of Shadowprey Village, Desolace. You have to kill Princess Theradras, who is the last boss in the instance.
-  * [ ] Seed of Life
+  * [x] Seed of Life
     - 🍎 `Seed of Life`
     - Location: Moonglade
 
