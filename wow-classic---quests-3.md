@@ -1,5 +1,5 @@
 ### Un'Goro Crater
- * [ ] Marvon's Workshop
+ * [x] Marvon's Workshop -> Zapper Fuel
    - Larion and Muigin ->
    - Location: Ratchet
 
