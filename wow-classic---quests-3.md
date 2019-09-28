@@ -12,7 +12,7 @@
    - Location: Azshara
 
 ### The Hinterlands
- * [ ] Venom to the Undercity
+ * [x] Venom to the Undercity
    - 🍎 `Faranell's Parcel`
    * [x] Summoning Shadra (Elite 55)
      - 🍎 `Gadrin's Parchment`
