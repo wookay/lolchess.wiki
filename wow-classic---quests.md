@@ -1,6 +1,7 @@
 
 ### Maraudon (46-55)
   * [ ] Shadowshard Fragments
+    - 🍎 Shadowshard Fragments: 1/10
     - Requires level 39, Shareable. Starts and ends with Uthel'nay (39, 86), located in Valley of Spirits, Orgrimmar.  Shadowshard Fragment drop from Shadowshard Rumbler and Shadowshard Smasher located on the Purple side outside of the instance.
 Rewards  Zealous Shadowshard Pendant or  Prodigious Shadowshard Pendant
   * [ ] Vyletongue Corruption
@@ -10,6 +11,7 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
   * [x] Corruption of Earth and Seed
     -  Requires level 45, Shareable. Starts and ends with Selendra (26, 77), located just south of Shadowprey Village, Desolace. You have to kill Princess Theradras, who is the last boss in the instance.
   * [ ] Seed of Life
+    - 🍎 `Seed of Life`
     - Location: Moonglade
 
 ### Sunken Temple (55-60)
@@ -21,6 +23,7 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
 sts
   * [ ] Into the Depths
+    - 🍎 `Atal'ai Stone Circle`
     - Requires level 46, and requires the breadcrumb  The Sunken Temple to be complete. When you enter the instance, go right down the stairs, killing worms and lurkers as you go. At the end of the corridor, there will be an alter with two snakes that you click on to turn in the quest. Click it again for the follow up quest below.
  * [ ] Secret of the Circle
     - Requires level 46 and completion of  Into the Depths. You must now kill Atal'alarion which requires activating the snake shrines in a certain order.
