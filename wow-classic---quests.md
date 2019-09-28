@@ -38,7 +38,6 @@ Rewards:  Hakkari Urn
     - Rewards:  Chained Essence of Eranikus. Note, if you keep going with the quest, you lose the cool trinket!
  * [ ] The God Hakkar
     - 🍎 `Egg of Hakkar`
-    - The Ancient Egg -> 
     - Requires level 40, and part of a long chain starting with  Screecher Spirits from Yeh'kinya. This quest will also take you to Zul'Farrak and Jintha'Alor.
     - Rewards:  Avenguard Helm,  Lifeforce Dirk,  Gemburst Circlet
 
