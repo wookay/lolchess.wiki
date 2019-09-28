@@ -52,6 +52,9 @@
 * Recipe: Slitherskin Mackerel
   - sold: 20 silver 90 copper
 
+* Recipe: Hot Wolf Ribs
+  - buy: 45 silver
+
 ### Leatherworking
 
 * Pattern: Barbaric Bracers
