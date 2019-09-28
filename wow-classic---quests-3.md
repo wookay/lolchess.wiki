@@ -25,15 +25,15 @@
    - 🍎 `Miniature Platinum Discs`
 
 ### Feralas
- * [ ] Natural Materials
+ * [x] Natural Materials
   - Splintered Log: 0/2
   - Encrusted Minerals: 0/6
   - Resilent Sinew: 0/20
   - Metallic Fragments: 0/40
- * [ ] Testing the Vessel (quest with Zapped Giants)
+ * [x] Testing the Vessel (quest with Zapped Giants)
   - You kill a Owlbeast in HINTERLANDS, then target it and use the Wildkin Muisek Vessel on it. Then you'll recive a Wildkin Muisek
   - 🍎 `Wildkin Muisek Vessel`
- * [ ] Zapped Giants
+ * [x] Zapped Giants
   - 🍎 `Zorbin's Ultra-Shrinker`
  * [x] The Mark of Quality
   - 🍎 `Thick Yeti Hide` 3/10
