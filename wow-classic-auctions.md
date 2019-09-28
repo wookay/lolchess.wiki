@@ -7,9 +7,9 @@
 * 🏅 Recipe: Roasted Kodo Meat
   - sold: 47 silver 86 copper, 57 silver 36 copper
 
-* 🏅🏅 Recipe: Crispy Bat Wing
+* 🏅🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
-  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper
+  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper, 85 silver 12 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
