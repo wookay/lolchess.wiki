@@ -51,7 +51,7 @@
   - sold: 33 silver 64 copper
 
 * Recipe: Slitherskin Mackerel
-  - sold: 20 silver 90 copper
+  - sold: 20 silver 90 copper, 21 silver 85 copper
 
 * Recipe: Hot Wolf Ribs
   - buy: 45 silver
