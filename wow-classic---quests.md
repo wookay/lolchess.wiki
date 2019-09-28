@@ -43,6 +43,27 @@ Rewards:  Hakkari Urn
     - Rewards:  Avenguard Helm,  Lifeforce Dirk,  Gemburst Circlet
 
 ### Blackrock Depths (52-60)
+ * KILL ON SIGHT: Dark Iron Dwarves
+   -  Starts from a WANTED sign in Kargath and requires level 48. Kill Anvilrage Guardsman, Anvilrage Warden, and Anvilrage Footman trash.
+ * KILL ON SIGHT: High Ranking Dark Iron Officials
+   - Follow-up quest, also starts from a sign in Kargath and requires level 50. Kill Anvilrage Medic, Anvilrage Soldier, Anvilrage Officer.
+ * Disharmony of Fire
+   - Requires completion of  Disharmony of Flame, which starts from Thunderheart in Kargath. For the followup quest, defeat Lord Incendius.
+Rewards  Sunborne Cape,  Nightfall Gloves,  Crypt Demon Bracers,  Stalwart Clutch
+ * The Last Element
+   - Starts from Shadowmage Vivian Lagrave in Kargath, requires level 48 and completion of  Disharmony of Flame. Requires you to loot  Essence of the Elements.
+Rewards  Lagrave's Seal
+ * Commander Gor'shak
+   - Starts from Galamav the Marksman and requires level 48 and completion of  Disharmony of Flame. You must get the key from High Interrogator Gerstahn to free Commander Gor'shak.
+ * A Taste of Flame
+   - Starts from Cyrus Therepentous in a cave at 94,31 in Burning Steppes, requires level 52. Part of a much larger quest series starting from  Divine Retribution. Must kill Bael'gar for  Encased Fiery Essence.
+Rewards  Shaleskin Cape,  Wyrmhide Spaulders,  Valconian Sash
+ * The Heart of the Mountain
+   - Starts from Maxwort Uberglint at Flame Crest, requires level 50. Introduces you to the Dark Iron Vault/Coffers.
+ * Dark Iron Legacy
+   - Starts from Franclorn Forgewright while dead, requires level 48. Kill Fineous Darkvire and bring  Ironfel to the Shrine of Thaurissan.
+Rewards  Shadowforge Key, allowing you to progress further in BRD.
+
 ### Lower Blackrock Spire (55-60)
 ### Upper Blackrock Spire (55-60)
 ### Dire Maul (55-60)
