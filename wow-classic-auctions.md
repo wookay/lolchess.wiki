@@ -9,7 +9,8 @@
 
 * 🏅🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
-  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper, 85 silver 12 copper
+  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper
+  - sold at booty bay: 85 silver 12 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
