@@ -16,9 +16,9 @@
   - buy: 50 silver
   - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper, 61 silver 59 copper x2, 88 silver 19 copper
 
-* 🏅 Recipe: Curiously Tasty Omelet
+* 🏅🏅 Recipe: Curiously Tasty Omelet
   - buy: 16 silver
-  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper, 78 silver 40 copper, 87 silver 90 copper, 64 silver 15 copper
+  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper, 78 silver 40 copper, 87 silver 90 copper, 64 silver 15 copper, 78 silver 40 copper
 
 * Recipe: Smoked Bear Meat
   - sold: 28 silver 86 copper
