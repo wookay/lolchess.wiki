@@ -13,6 +13,7 @@
 
 ### The Hinterlands
  * [ ] Venom to the Undercity
+   - 🍎 `Faranell's Parcel`
    * [x] Summoning Shadra (Elite 55)
      - 🍎 `Gadrin's Parchment`
      * [x] Swamp of Sorrows - The Atal'ai Exile
