@@ -12,9 +12,10 @@
    - Location: Azshara
 
 ### The Hinterlands
- * [ ] Summoning Shadra (Elite 55)
-   - 🍎 `Gadrin's Parchment`
-   * [x] Swamp of Sorrows - The Atal'ai Exile
+ * [ ] Venom to the Undercity
+   * [x] Summoning Shadra (Elite 55)
+     - 🍎 `Gadrin's Parchment`
+     * [x] Swamp of Sorrows - The Atal'ai Exile
  * [ ] The Ancient Egg (Elite 50)
 
 ### Thunder Bluff
