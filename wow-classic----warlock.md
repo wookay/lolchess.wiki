@@ -1,6 +1,7 @@
-https://classic.wowhead.com/quest=8419/an-imps-request
-Warlock ST Quest Chain
-As a  Warlock your ST quest chain begins with your class trainer in any major city. Pick up  An Imp's Request which requires you to bring a 🍎 `Felcloth` to Impsy in Felwood. Buy one of these off the auction house and head to Felwood.
+### Warlock ST Quest Chain
+ - Requires level 50
+ - https://classic.wowhead.com/quest=8419/an-imps-request
+ - As a  Warlock your ST quest chain begins with your class trainer in any major city. Pick up  An Imp's Request which requires you to bring a 🍎 `Felcloth` to Impsy in Felwood. Buy one of these off the auction house and head to Felwood.
 
 
 ### Demon
