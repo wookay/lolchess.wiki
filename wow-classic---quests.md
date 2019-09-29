@@ -44,7 +44,7 @@ Rewards:  Hakkari Urn
 
 ### BRD - Blackrock Depths (52-60)
  * [ ] Lost Thunderbrew Recipe
- * KILL ON SIGHT: Dark Iron Dwarves
+ * `!` KILL ON SIGHT: Dark Iron Dwarves
    -  Starts from a WANTED sign in Kargath and requires level 48. Kill Anvilrage Guardsman, Anvilrage Warden, and Anvilrage Footman trash.
  * KILL ON SIGHT: High Ranking Dark Iron Officials
    - Follow-up quest, also starts from a sign in Kargath and requires level 50. Kill Anvilrage Medic, Anvilrage Soldier, Anvilrage Officer.
