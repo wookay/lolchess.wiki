@@ -1,23 +1,23 @@
 ### Cooking
 
-* Expert Cookbook
-  - buy: 1 gold
-  - sold
-
-* 🏅 Recipe: Roasted Kodo Meat
-  - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper
-  - sold at booty bay: 3 silver 16 copper
-
 * 🏅🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper
   - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper
   - sold at booty bay: 85 silver 12 copper
+
+* 🏅 Recipe: Roasted Kodo Meat
+  - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper
+  - sold at booty bay: 3 silver 16 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
   - buy: 50 silver
   - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper, 61 silver 59 copper x2, 88 silver 19 copper, 1 gold 2 silver 44 copper
   - sold at booty bay: 54 silver 95 copper
+
+* 🏅🏅 Recipe: Hot Wolf Ribs
+  - buy: 45 silver
+  - sold: 1 gold 49 silver 94 copper
 
 * 🏅🏅 Recipe: Curiously Tasty Omelet
   - buy: 16 silver
@@ -31,18 +31,6 @@
   - buy: 5 silver
   - sold: 29 silver 22 copper, 33 silver 49 copper
 
-* Recipe: Carrion Surprise
-  - buy: 50 silver
-  - sold: 59 silver 48 copper
-
-* Recipe: Heavy Crocolisk Stew
-  - buy: 20 silver
-  - sold: 29 silver 50 copper, 41 silver
-
-* Recipe: Dragonbreath Chili
-  - buy: 70 silver
-  - sold: 79 silver 48 copper
-
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver
   - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper
@@ -55,9 +43,21 @@
 * Recipe: Slitherskin Mackerel
   - sold: 20 silver 90 copper, 21 silver 85 copper
 
-* 🏅🏅 Recipe: Hot Wolf Ribs
-  - buy: 45 silver
-  - sold: 1 gold 49 silver 94 copper
+* Recipe: Carrion Surprise
+  - buy: 50 silver
+  - sold: 59 silver 48 copper
+
+* Recipe: Heavy Crocolisk Stew
+  - buy: 20 silver
+  - sold: 29 silver 50 copper, 41 silver
+
+* Recipe: Dragonbreath Chili
+  - buy: 70 silver
+  - sold: 79 silver 48 copper
+
+* Expert Cookbook
+  - buy: 1 gold
+  - sold
 
 ### Leatherworking
 
