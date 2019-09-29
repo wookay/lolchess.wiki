@@ -1,6 +1,6 @@
 * 🏅 Deadly Blunderbuss
   - Copper Tube: 2, Handful of Copper Bolts: 4, Wooden Stock: 1, Medium Leather: 2
-  - sold: 49 silver 71 copper x3, 43 silver 6 copper, 46 silver 86 copper
+  - sold: 49 silver 71 copper x3, 43 silver 6 copper, 46 silver 86 copper, 82 silver 96 copper
 
 * Schematic: Accurate Scope
   - Reagents: Bronze Tube, Jade, Citrine
