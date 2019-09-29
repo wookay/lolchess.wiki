@@ -25,6 +25,9 @@
  * [x] The Ancient Egg (Elite 50)
 
 ### Thunder Bluff
+ * [ ] Morrowgrain Research
+   - Location: Un'Goro
+   - 🍎 `Evergreen Pouch`, `Packet of Tharlendris Seeds`
  * [x] Seeing What Happens
    - Locations: Tanaris
    - 🍎 `Miniature Platinum Discs`
