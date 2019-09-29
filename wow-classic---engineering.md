@@ -20,6 +20,8 @@
 * Rough Blasting Powder
   - Rough Stone: 1
 
+* Expert (150-225) – After you reach at least 125 engineering, Alliance players must go to Springspindle Fizzlegear in Ironforge, and Horde players must go to Roxxik in Orgrimmar for advanced techniques.
+* Artisan (225-300) – All players must now make the journey to Gadgetzan to train with Buzzek Bracketswing.
 Visit your trainer Roxxik in Orgrimmar or Springspindle Fizzlegear in Ironforge then learn Expert Engineering.
 
 ```
