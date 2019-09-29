@@ -1,28 +1,35 @@
 ### Cooking
 
 * 🏅🏅🏅 Recipe: Crispy Bat Wing
-  - buy: 25 copper
+  - buy: 25 copper 👝
   - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper
   - sold at booty bay: 85 silver 12 copper
 
 * 🏅 Recipe: Roasted Kodo Meat
-  - buy: 2 silver 40 copper
+  - buy: 2 silver 40 copper 👝
   - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper
   - sold at booty bay: 3 silver 16 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
-  - buy: 50 silver
+  - buy: 50 silver 👝
   - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper, 61 silver 59 copper x2, 88 silver 19 copper, 1 gold 2 silver 44 copper
   - sold at booty bay: 54 silver 95 copper
 
 * 🏅🏅 Recipe: Hot Wolf Ribs
-  - buy: 45 silver
+  - buy: 45 silver 👝
   - sold: 1 gold 49 silver 94 copper
 
 * 🏅🏅 Recipe: Curiously Tasty Omelet
-  - buy: 16 silver
+  - buy: 16 silver 👝
   - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper, 78 silver 40 copper, 87 silver 90 copper, 64 silver 15 copper, 78 silver 40 copper
+
+* 🏅 Recipe: Jungle Stew
+  - buy: 30 silver 👝
+  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper
+
+* Recipe: Monster Omelet
+  - buy: 1 gold 8 silver `Bloodvenom Post - Bale` 👝
 
 * Recipe: Smoked Bear Meat
   - sold: 28 silver 86 copper
@@ -31,13 +38,6 @@
   - `Revantusk Village - Otho Moji'ko <Cooking Supplier>`
   - buy: 5 silver
   - sold: 29 silver 22 copper, 33 silver 49 copper
-
-* 🏅 Recipe: Jungle Stew
-  - buy: 30 silver
-  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper
-
-* Recipe: Monster Omelet
-  - buy: 1 gold 8 silver `Bloodvenom Post - Bale`
 
 * Recipe: Rockscale Cod
   - `Booty Bay - Kelsey Yance <Cook>`
