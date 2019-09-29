@@ -11,6 +11,9 @@
  * [ ] Seeping Corruption
    - 🍎 `Box of Empty Vials`
    - Location: Azshara
+ * [ ] Melding of Influences
+   - 🍎 `Encased Corrupt Ooze`
+   - Location: Un'Goro
 
 ### Orgrimmar
  * [ ] Betrayed (53)
