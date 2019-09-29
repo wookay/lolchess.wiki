@@ -3,6 +3,14 @@
  - https://classic.wowhead.com/quest=8419/an-imps-request
  - As a  Warlock your ST quest chain begins with your class trainer in any major city. Pick up  An Imp's Request which requires you to bring a 🍎 `Felcloth` to Impsy in Felwood. Buy one of these off the auction house and head to Felwood.
 
+### Trainers
+ * Razor Hill, Durotar: Dhugru Gorelust
+ * Valley of Trials, Durotar: Nartok
+ * Cleft of Shadow, Orgrimmar: Grol'dar, Mirket, Zevrost
+ * Stonard, Swamp of Sorrows: Kartosh
+ * Deathknell, Tirisfal Glades: Maximillion
+ * Brill, Tirisfal Glades: Rupert Boch
+ * Magic Quarter, Undercity: Kaal Soulreaper, Luther Pickman, Richard Kerwin
 
 ### Demon
 
