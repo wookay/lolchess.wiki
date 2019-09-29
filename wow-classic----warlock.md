@@ -15,16 +15,16 @@
 ### Demon
 
 * Imp
-  - Blood Pack - Rank 4 []5
+  - Blood Pack - Rank 5
   - Fire Shield - Rank 4
   - Firebolt - Rank 6
   - Phase Shift
 
 * Voidwalker
-  - Consume Shadows - Rank 4 []5
+  - Consume Shadows - Rank 5
   - Sacrifice - Rank 5
   - Suffering - Rank 3
-  - Torment - Rank 4 []5
+  - Torment - Rank 5
 
 * Succubus
   - Lash of Pain - Rank 4
