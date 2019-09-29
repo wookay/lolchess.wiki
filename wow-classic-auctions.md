@@ -55,8 +55,9 @@
 * Recipe: Slitherskin Mackerel
   - sold: 20 silver 90 copper, 21 silver 85 copper
 
-* Recipe: Hot Wolf Ribs
+* 🏅🏅 Recipe: Hot Wolf Ribs
   - buy: 45 silver
+  - sold: 1 gold 49 silver 94 copper
 
 ### Leatherworking
 
