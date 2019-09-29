@@ -42,7 +42,8 @@ Rewards:  Hakkari Urn
     - Requires level 40, and part of a long chain starting with  Screecher Spirits from Yeh'kinya. This quest will also take you to Zul'Farrak and Jintha'Alor.
     - Rewards:  Avenguard Helm,  Lifeforce Dirk,  Gemburst Circlet
 
-### Blackrock Depths (52-60)
+### BRD - Blackrock Depths (52-60)
+ * [ ] Lost Thunderbrew Recipe
  * KILL ON SIGHT: Dark Iron Dwarves
    -  Starts from a WANTED sign in Kargath and requires level 48. Kill Anvilrage Guardsman, Anvilrage Warden, and Anvilrage Footman trash.
  * KILL ON SIGHT: High Ranking Dark Iron Officials
