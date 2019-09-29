@@ -6,6 +6,7 @@
   - sold at booty bay: 85 silver 12 copper
 
 * 🏅 Recipe: Roasted Kodo Meat
+  - buy: 2 silver 40 copper
   - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper
   - sold at booty bay: 3 silver 16 copper
 
