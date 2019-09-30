@@ -14,7 +14,7 @@
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
   - buy: 50 silver 👝
   - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper, 61 silver 59 copper x2, 88 silver 19 copper, 1 gold 2 silver 44 copper
-  - sold at booty bay: 54 silver 95 copper
+  - sold at booty bay: 54 silver 95 copper, 89 silver 8 copper
 
 * 🏅🏅 Recipe: Hot Wolf Ribs
   - buy: 45 silver 👝
