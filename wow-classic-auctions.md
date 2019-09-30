@@ -8,7 +8,7 @@
 * 🏅 Recipe: Roasted Kodo Meat
   - buy: 2 silver 40 copper 👝
   - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper
-  - sold at booty bay: 3 silver 16 copper, 27 silver 30 copper
+  - sold at booty bay: 3 silver 16 copper, 27 silver 30 copper, 86 silver 80 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
@@ -29,9 +29,9 @@
   - buy: 30 silver 👝
   - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper
 
-* Recipe: Monster Omelet
+* 🏅 Recipe: Monster Omelet
   - buy: 1 gold 8 silver `Bloodvenom Post - Bale` 👝
-  - sold: 1 gold 62 silver 59 copper
+  - sold: 1 gold 62 silver 59 copper, 3 gold 3 silver
 
 * Recipe: Smoked Bear Meat
   - sold: 28 silver 86 copper
