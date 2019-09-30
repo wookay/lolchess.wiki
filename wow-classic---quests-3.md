@@ -1,7 +1,7 @@
 ### Un'Goro Crater
  * [ ] Alien Ecoogy
    - 🍎 `Unused Scraping Vial`
- * [ ] Lost!
+ * [x] Lost!
    - 🍎 `Spraggle's Canteen`
  * [x] Marvon's Workshop -> Zapper Fuel
    - Larion and Muigin ->
@@ -36,7 +36,7 @@
  * [x] The Ancient Egg (Elite 50)
 
 ### Thunder Bluff
- * [ ] Morrowgrain Research
+ * [x] Morrowgrain Research
    - Location: Un'Goro
    - 🍎 `Evergreen Pouch`, `Packet of Tharlendris Seeds`
  * [x] Seeing What Happens
