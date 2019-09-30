@@ -1,32 +1,9 @@
-### Trade Goods - reserve price
-* fabric
-  - Silk Cloth (20): 45 silver
-  - Megaweave Cloth (20): 1 gold 20 silver
-* herbs
-  - Peacebloom (20): 3 silver
-  - Bruiseweed (20): 5 silver 20 copper
-  - Mageroyal (20): 6 silver 40 copper
-  - Earthroot (20): 11 silver 80 copper
-  - Silverleaf (20): 15 silver 20 copper
-  - Kingsblood (20): 39 silver
-  - Wild Steelbloom (20): 40 silver
-  - Liferoot (20): 49 silver
-  - Khadgar's Whisker (20): 65 silver 40 copper
-  - Stranglekelp (20): 81 silver
-  - Fadeleaf (20): 88 silver 20 copper
-  - Purple Lotus (20): 99 silver 80 copper
-  - Swiftthistle (20): 1 gold 58 silver
-  - Briarthorn (20): 1 gold 77 silver
-  - Firebloom (20): 2 gold 25 silver 25 copper
-  - Goldthorn (20): 2 gold 45 silver
-  - Sungrass (20): 5 gold
-
 ### Cooking
 
 * 🏅🏅🏅 Recipe: Crispy Bat Wing
   - buy: 25 copper 👝
   - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper
-  - sold at booty bay: 85 silver 12 copper
+  - sold at booty bay: 85 silver 12 copper, 76 silver 62 copper
 
 * 🏅 Recipe: Roasted Kodo Meat
   - buy: 2 silver 40 copper 👝
@@ -200,3 +177,26 @@
 * Recipe: Rage Potion
   - buy: 1 silver
   - sold: 10 silver 49 copper
+
+### Trade Goods - reserve price
+* fabric
+  - Silk Cloth (20): 45 silver
+  - Megaweave Cloth (20): 1 gold 20 silver
+* herbs
+  - Peacebloom (20): 3 silver
+  - Bruiseweed (20): 5 silver 20 copper
+  - Mageroyal (20): 6 silver 40 copper
+  - Earthroot (20): 11 silver 80 copper
+  - Silverleaf (20): 15 silver 20 copper
+  - Kingsblood (20): 39 silver
+  - Wild Steelbloom (20): 40 silver
+  - Liferoot (20): 49 silver
+  - Khadgar's Whisker (20): 65 silver 40 copper
+  - Stranglekelp (20): 81 silver
+  - Fadeleaf (20): 88 silver 20 copper
+  - Purple Lotus (20): 99 silver 80 copper
+  - Swiftthistle (20): 1 gold 58 silver
+  - Briarthorn (20): 1 gold 77 silver
+  - Firebloom (20): 2 gold 25 silver 25 copper
+  - Goldthorn (20): 2 gold 45 silver
+  - Sungrass (20): 5 gold
