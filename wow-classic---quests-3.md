@@ -10,6 +10,10 @@
 ### Undercity
  * [ ] Seeping Corruption
    - 🍎 `Box of Empty Vials`
+   - [x] Tide Pool 1 is at 48, 60
+   - [x] Tide Pool 2 is at 47, 51
+   - [x] Tide Pool 3 is at 48, 48
+   - [x] Tide Pool 4 is at 47, 46
    - Location: Azshara
  * [ ] Melding of Influences
    - 🍎 `Encased Corrupt Ooze`
