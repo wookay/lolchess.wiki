@@ -34,7 +34,7 @@
   - Torment - Rank 5
 
 * Succubus
-  - Lash of Pain - Rank 4
+  - Lash of Pain - Rank 4 []5
   - Lesser Invisibility
   - Seduction
   - Soothing Kiss - Rank 3
@@ -42,5 +42,5 @@
 * Felhunter
   - Devour Magic - Rank 3
   - Paranoia
-  - Spell Lock - Rank 1
+  - Spell Lock - Rank 1 []2
   - Tainted Blood - Rank 3
