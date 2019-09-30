@@ -2,6 +2,7 @@
  * [ ] Show Your Work
   - Mithril Tube: 0/6
   - Accurate Scope: 0/1
+    - Bronze Tube, Jade, Citrine
   - Advanced Target Dummy: 0/2
 
 * 🏅 Deadly Blunderbuss
