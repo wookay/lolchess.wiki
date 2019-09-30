@@ -1,3 +1,7 @@
+### Felwood
+ * [ ] Well of Corruption
+   - 🍎 `Hardened Flasket`
+
 ### Un'Goro Crater
  * [ ] Alien Ecoogy
    - 🍎 `Unused Scraping Vial`
@@ -11,6 +15,12 @@
  * [ ] Broken Alliances (Elite 50)
    - 🍎 `Sign of the Earth`
 
+### Orgrimmar
+ * [ ] Betrayed (53)
+   - Location: Azshara
+
+***
+
 ### Undercity
  * [x] Seeping Corruption
    - 🍎 `Box of Empty Vials`
@@ -22,10 +32,6 @@
  * [x] Melding of Influences
    - 🍎 `Encased Corrupt Ooze`
    - Location: Un'Goro
-
-### Orgrimmar
- * [ ] Betrayed (53)
-   - Location: Azshara
 
 ### The Hinterlands
  * [x] Venom to the Undercity
@@ -61,17 +67,6 @@
  * [x] A Shrunken Head
   - 🍎 `A Shrunken Head`
 
-### Tanaris
- * `!` Gadgetzan Water Survey
-   - 🍎 `Untapped Dowsing Widget`
- * [x] Find OOX-17/TN!
-   - 🍎 `OOX-17/TN Distress Beacon`
- * [x] Screecher Spirits
-   - 🍎 `Yeh'kinya's Bramble`
-   - Locations: Feralas
-
-***
-
 ### Undercity
   * [x] Lines of Communication
     - Locations: Hinterlands
@@ -82,6 +77,11 @@
     - Stranglethorn Vale - Mogh the Undying https://classic.wowhead.com/npc=1060/mogh-the-undying
 
 ### Tanaris
+ * [x] Find OOX-17/TN!
+   - 🍎 `OOX-17/TN Distress Beacon`
+ * [x] Screecher Spirits
+   - 🍎 `Yeh'kinya's Bramble`
+   - Locations: Feralas
   * Stoley's Shipment
   * -- Tanaris Field Sampling https://classicdb.ch/?quest=654
     - 🍎 `Field Testing Kit`
