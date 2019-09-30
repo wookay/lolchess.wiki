@@ -1,8 +1,9 @@
-###
- * [ ] Flawless Fel Essence
-   - [ ] Azshara
-   - [ ] Jaedenar
-   - [ ] Dark Portal - Blasted Lands
+### Warlock
+ * [x] Flawless Fel Essence
+   - [x] Azshara
+   - [x] Jaedenar
+   - [x] Dark Portal - Blasted Lands
+* `!` Kroshius' Infernal Core
 
 
 ### Warlock ST Quest Chain
