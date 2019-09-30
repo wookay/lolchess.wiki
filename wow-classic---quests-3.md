@@ -1,4 +1,8 @@
 ### Un'Goro Crater
+ * [ ] Alien Ecoogy
+   - 🍎 `Unused Scraping Vial`
+ * [ ] Lost!
+   - 🍎 `Spraggle's Canteen`
  * [x] Marvon's Workshop -> Zapper Fuel
    - Larion and Muigin ->
    - Location: Ratchet
