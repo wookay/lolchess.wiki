@@ -1,3 +1,10 @@
+###
+ * [ ] Flawless Fel Essence
+   - [ ] Azshara
+   - [ ] Jaedenar
+   - [ ] Dark Portal - Blasted Lands
+
+
 ### Warlock ST Quest Chain
  - Requires level 50
  - https://classic.wowhead.com/quest=8419/an-imps-request
