@@ -15,19 +15,6 @@
   - Vulture Gizzard: 1/10
   - Snickerfang Jowl: 0/2
 
-### Felwood
- * [ ] Well of Corruption
-   - 🍎 `Hardened Flasket`
-
-### Un'Goro Crater
- * [ ] Alien Ecoogy
-   - 🍎 `Unused Scraping Vial`
- * [x] Lost!
-   - 🍎 `Spraggle's Canteen`
- * [x] Marvon's Workshop -> Zapper Fuel
-   - Larion and Muigin ->
-   - Location: Ratchet
-
 ### Badlands
  * [ ] Broken Alliances (Elite 50)
    - 🍎 `Sign of the Earth`
@@ -37,6 +24,17 @@
    - Location: Azshara
 
 ***
+
+### Felwood
+ * [x] Well of Corruption
+   - 🍎 `Hardened Flasket`
+
+### Un'Goro Crater
+ * [x] Lost!
+   - 🍎 `Spraggle's Canteen`
+ * [x] Marvon's Workshop -> Zapper Fuel
+   - Larion and Muigin ->
+   - Location: Ratchet
 
 ### Undercity
  * [x] Seeping Corruption
