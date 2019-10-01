@@ -15,23 +15,23 @@ Rewards  Woodseed Hoop,  Sagebrush Girdle, or  Branchclaw Gauntlets
     - Location: Moonglade
 
 ### Sunken Temple (55-60)
-  * [ ] The Temple of Atal'Hakkar
+  * [x] The Temple of Atal'Hakkar
     - Requires level 38, and requires you to do the quest chain starting with  Pool of Tears from Fel'zerul in Stonard. The Fetish of Hakkar drops from any Atal'ai Elites inside and outside the dungeon.
     * [x] Pool of Tears -> The Atal'ai Exile -> Return to Fel'Zerul
       - Requires level 46, starts from in Swamp of Sorrows
-  * [ ] Zapper Fuel (Elite)
+  * [x] Zapper Fuel (Elite)
     - 🍎 `Unloaded Zapper`
     - [x] Larion and Muigin
        - Location: Un'Goro Crater
     - Requires level 47, and requires you to do the two previous quests starting from  Larion and Muigin given by Larion.  Atal'ai Haze drops from Murk Worm, Deep Lurker, and Saturated Ooze.
 sts
-  * [ ] Into the Depths
+  * [x] Into the Depths
     - 🍎 `Atal'ai Stone Circle`
     - Requires level 46, and requires the breadcrumb  The Sunken Temple to be complete. When you enter the instance, go right down the stairs, killing worms and lurkers as you go. At the end of the corridor, there will be an alter with two snakes that you click on to turn in the quest. Click it again for the follow up quest below.
- * [ ] Secret of the Circle
+ * [x] Secret of the Circle
     - Requires level 46 and completion of  Into the Depths. You must now kill Atal'alarion which requires activating the snake shrines in a certain order.
 Rewards:  Hakkari Urn
- * [ ] Jammal'an the Prophet
+ * [x] Jammal'an the Prophet
     - Requires level 38, starts from Atal'ai Exile in the Hinterlands. Kill the boss Jammal'an the Prophet.
     - Rewards:  Rainstrider Leggings or  Helm of Exile
  * `!` The Essence of Eranikus
