@@ -1,5 +1,5 @@
 ### Blasted Lands
- * [ ] A Boar's Vitality
+* [ ] A Boar's Vitality
   - Rewards: 🍎 `Lung Juice Cocktail` - Increases Stamina by 25 when consumed. Effect lasts for 60 minutes.
   - Blasted Boar Lung: 2/3
   - Scorpok Pincer: 0/2
