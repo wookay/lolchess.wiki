@@ -5,6 +5,16 @@
   - Scorpok Pincer: 0/2
   - Basilisk Brain: 0/1
 
+* [ ] The Basilisk's Bite
+  - Rewards: 🍎 `Cerebral Cortex Compound` - Increases Intellect by 25 when consumed. Effect lasts for 60 minutes.
+  - Basilisk Brain: 0/10
+  - Vulture Gizzard: 1/2
+
+* [ ] Vulture's Vigor
+  - Rewards: 🍎 `Gizzard Gum` - Increases Spirit by 25 when consumed. Effect lasts for 60 minutes.
+  - Vulture Gizzard: 1/10
+  - Snickerfang Jowl: 0/2
+
 ### Felwood
  * [ ] Well of Corruption
    - 🍎 `Hardened Flasket`
