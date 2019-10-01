@@ -1,5 +1,5 @@
 ### 
- * [ ] Show Your Work
+ * [x] Show Your Work
   - Mithril Tube: 0/6
   - Accurate Scope: 0/1
     - Bronze Tube, Jade, Citrine
@@ -10,7 +10,7 @@
   - sold: 49 silver 71 copper x3, 43 silver 6 copper, 46 silver 86 copper, 82 silver 96 copper
 
 * 🏅 Gyrochronatom
-  - sold: 56 silver 69 copper x2
+  - sold: 56 silver 69 copper x2, 67 silver 14 copper
 
 * Schematic: Accurate Scope
   - Reagents: Bronze Tube, Jade, Citrine
