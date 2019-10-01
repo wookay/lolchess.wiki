@@ -1,6 +1,6 @@
 ### Cooking
 
-* 🏅🏅🏅 Recipe: Crispy Bat Wing
+* 🏅🏅🏅 Recipe: Crispy Bat Wing 🤼‍♂️
   - buy: 25 copper 👝
   - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper
   - sold at booty bay: 85 silver 12 copper, 76 silver 62 copper, 85 silver 12 copper
@@ -16,7 +16,7 @@
   - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper, 61 silver 59 copper x2, 88 silver 19 copper, 1 gold 2 silver 44 copper
   - sold at booty bay: 54 silver 95 copper, 89 silver 8 copper
 
-* 🏅🏅 Recipe: Hot Wolf Ribs
+* 🏅🏅 Recipe: Hot Wolf Ribs 🤼‍♂️
   - buy: 45 silver 👝
   - sold: 1 gold 49 silver 94 copper
   - sold at booty bay: 1 gold 22 silver 44 copper
@@ -27,9 +27,9 @@
 
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver 👝
-  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper
+  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper, 37 silver 93 copper
 
-* 🏅 Recipe: Monster Omelet
+* 🏅 Recipe: Monster Omelet 🤼‍♂️
   - buy: 1 gold 8 silver `Bloodvenom Post - Bale` 👝
   - sold: 1 gold 62 silver 59 copper, 3 gold 3 silver
 
