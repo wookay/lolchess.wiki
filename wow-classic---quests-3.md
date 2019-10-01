@@ -1,3 +1,10 @@
+### Blasted Lands
+ * [ ] A Boar's Vitality
+  - Rewards: 🍎 `Lung Juice Cocktail` - Increases Stamina by 25 when consumed. Effect lasts for 60 minutes.
+  - Blasted Boar Lung: 2/3
+  - Scorpok Pincer: 0/2
+  - Basilisk Brain: 0/1
+
 ### Felwood
  * [ ] Well of Corruption
    - 🍎 `Hardened Flasket`
