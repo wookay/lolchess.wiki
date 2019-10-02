@@ -1,3 +1,17 @@
+### Searing Gorge
+ * Restoring Fiery Flux Supplies via Kingsblood
+   - Incendosaur Scale x2
+   - Kingsblood x4
+   - Coal 1
+ * Restoring Fiery Flux Supplies via Iron
+   - Incendosaur Scale x2
+   - Iron Bar x4
+   - Coal 1
+ * Restoring Fiery Flux Supplies via Heavy Leather
+   - Incendosaur Scale x2
+   - Heavy Leather x10
+   - Coal 1
+
 ### Burning Steppes
   - [ ] Tablet of the Seven
   - [ ] Broodling Essence
