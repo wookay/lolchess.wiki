@@ -1,3 +1,8 @@
+### Burning Steppes
+  - [ ] Tablet of the Seven
+  - [ ] Broodling Essence
+    - 🍎 `Draco-Incarcinatrix 900`
+
 ### Blasted Lands
 * [ ] A Boar's Vitality
   - Rewards: 🍎 `Lung Juice Cocktail` - Increases Stamina by 25 when consumed. Effect lasts for 60 minutes.
