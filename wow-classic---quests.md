@@ -43,8 +43,9 @@ Rewards:  Hakkari Urn
     - Rewards:  Avenguard Helm,  Lifeforce Dirk,  Gemburst Circlet
 
 ### BRD - Blackrock Depths (52-60)
+ * [ ] Ribbly Screwspigot
  * [ ] Lost Thunderbrew Recipe
- * `!` KILL ON SIGHT: Dark Iron Dwarves
+ * [ ] KILL ON SIGHT: Dark Iron Dwarves
    -  Starts from a WANTED sign in Kargath and requires level 48. Kill Anvilrage Guardsman, Anvilrage Warden, and Anvilrage Footman trash.
  * KILL ON SIGHT: High Ranking Dark Iron Officials
    - Follow-up quest, also starts from a sign in Kargath and requires level 50. Kill Anvilrage Medic, Anvilrage Soldier, Anvilrage Officer.
@@ -59,7 +60,7 @@ Rewards  Lagrave's Seal
  * A Taste of Flame
    - Starts from Cyrus Therepentous in a cave at 94,31 in Burning Steppes, requires level 52. Part of a much larger quest series starting from  Divine Retribution. Must kill Bael'gar for  Encased Fiery Essence.
 Rewards  Shaleskin Cape,  Wyrmhide Spaulders,  Valconian Sash
- * The Heart of the Mountain
+ * [ ] The Heart of the Mountain
    - Starts from Maxwort Uberglint at Flame Crest, requires level 50. Introduces you to the Dark Iron Vault/Coffers.
  * Dark Iron Legacy
    - Starts from Franclorn Forgewright while dead, requires level 48. Kill Fineous Darkvire and bring  Ironfel to the Shrine of Thaurissan.
