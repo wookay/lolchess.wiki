@@ -50,7 +50,7 @@ Rewards:  Hakkari Urn
  * KILL ON SIGHT: High Ranking Dark Iron Officials
    - Follow-up quest, also starts from a sign in Kargath and requires level 50. Kill Anvilrage Medic, Anvilrage Soldier, Anvilrage Officer.
  * Disharmony of Fire
-   - Requires completion of  Disharmony of Flame, which starts from Thunderheart in Kargath. For the followup quest, defeat Lord Incendius.
+   - Requires completion of  `Disharmony of Flame`, which starts from Thunderheart in Kargath. For the followup quest, defeat Lord Incendius.
 Rewards  Sunborne Cape,  Nightfall Gloves,  Crypt Demon Bracers,  Stalwart Clutch
  * The Last Element
    - Starts from Shadowmage Vivian Lagrave in Kargath, requires level 48 and completion of  Disharmony of Flame. Requires you to loot  Essence of the Elements.
