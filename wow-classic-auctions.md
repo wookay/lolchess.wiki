@@ -7,7 +7,7 @@
 
 * 🏅 Recipe: Roasted Kodo Meat
   - buy: 2 silver 40 copper 👝
-  - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper
+  - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper, 28 silver 86 copper
   - sold at booty bay: 3 silver 16 copper, 27 silver 30 copper, 86 silver 80 copper, 27 silver 30 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
