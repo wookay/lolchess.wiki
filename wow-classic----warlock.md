@@ -24,7 +24,7 @@
 
 * Imp
   - Blood Pack - Rank 5
-  - Fire Shield - Rank 4
+  - Fire Shield - Rank 5
   - Firebolt - Rank 6
   - Phase Shift
 
@@ -41,7 +41,7 @@
   - Soothing Kiss - Rank 3
 
 * Felhunter
-  - Devour Magic - Rank 3
+  - Devour Magic - Rank 4
   - Paranoia
   - Spell Lock - Rank 1 []2
   - Tainted Blood - Rank 3
