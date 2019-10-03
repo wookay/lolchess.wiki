@@ -18,7 +18,7 @@
 
 * 🏅🏅 Recipe: Hot Wolf Ribs 🤼‍♂️
   - buy: 45 silver 👝
-  - sold: 1 gold 49 silver 94 copper
+  - sold: 1 gold 49 silver 94 copper, 1 gold 7 silver 19 copper
   - sold at booty bay: 1 gold 22 silver 44 copper, 97 silver 58 copper, 89 silver 8 copper
 
 * 🏅🏅 Recipe: Curiously Tasty Omelet
