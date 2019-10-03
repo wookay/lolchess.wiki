@@ -3,23 +3,23 @@
 * 🏅🏅🏅 Recipe: Crispy Bat Wing 🤼‍♂️
   - buy: 25 copper 👝
   - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper, 19 silver
-  - sold at booty bay: 85 silver 12 copper, 76 silver 62 copper, 85 silver 12 copper, 42 silver 62 copper, 51 silver 12 copper
+  - sold at booty bay: 85 silver 12 copper, 76 silver 62 copper, 85 silver 12 copper, 42 silver 62 copper, 51 silver 12 copper, 85 silver 12 copper
 
 * 🏅 Recipe: Roasted Kodo Meat
   - buy: 2 silver 40 copper 👝
   - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper
-  - sold at booty bay: 3 silver 16 copper, 27 silver 30 copper, 86 silver 80 copper
+  - sold at booty bay: 3 silver 16 copper, 27 silver 30 copper, 86 silver 80 copper, 27 silver 30 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
   - `Grom'gol Base Camp - Nerrist <Trade Goods>`
   - buy: 50 silver 👝
   - sold: 59 silver 48 copper, 68 silver 98 copper, 73 silver 94 copper x2, 83 silver 44 copper, 55 silver 66 copper, 61 silver 59 copper x2, 88 silver 19 copper, 1 gold 2 silver 44 copper
-  - sold at booty bay: 54 silver 95 copper, 89 silver 8 copper
+  - sold at booty bay: 54 silver 95 copper, 89 silver 8 copper, 84 silver 83 copper
 
 * 🏅🏅 Recipe: Hot Wolf Ribs 🤼‍♂️
   - buy: 45 silver 👝
   - sold: 1 gold 49 silver 94 copper
-  - sold at booty bay: 1 gold 22 silver 44 copper, 97 silver 58 copper
+  - sold at booty bay: 1 gold 22 silver 44 copper, 97 silver 58 copper, 89 silver 8 copper
 
 * 🏅🏅 Recipe: Curiously Tasty Omelet
   - buy: 16 silver 👝
