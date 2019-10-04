@@ -1,5 +1,9 @@
+### Tirisfal Glades
+ * [ ] A Plague Upon Thee
+   - 🍎 `Empty Termite Jar`
+
 ### Winterspring
- * The Everlook Report
+ * [x] The Everlook Report
    - 🍎 `Everlook Report`
  * Duke Nicholas Zverenhoff
    - 🍎 `Studies in Spirit Speaking`
