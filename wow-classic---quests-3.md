@@ -8,6 +8,13 @@
  * [ ] A Matter of Time
    - 🍎 `Temporal Displacer`
 
+### Eastern Plaguelands
+ * [ ] That's Asking A Lot
+   - Thorium Bar: 0/2
+   - Golden Rod: 0/1
+   - Hi-Explosive Bomb: 0/8
+   - Unstable Trigger: 0/8
+
 ### Winterspring
  * [x] The Everlook Report
    - 🍎 `Everlook Report`
