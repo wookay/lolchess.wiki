@@ -11,6 +11,8 @@
    - 🍎 `Everlook Report`
  * Duke Nicholas Zverenhoff
    - 🍎 `Studies in Spirit Speaking`
+ * Are We There, Yeti?
+   - 🍎 `Thick Yeti Fur`: 3/10
 
 ### Searing Gorge
  * Restoring Fiery Flux Supplies via Kingsblood
