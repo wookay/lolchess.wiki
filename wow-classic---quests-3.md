@@ -45,28 +45,28 @@
     - 🍎 `Draco-Incarcinatrix 900`
 
 ### Blasted Lands
-* [ ] A Boar's Vitality
+* [x] A Boar's Vitality
   - Rewards: 🍎 `Lung Juice Cocktail` - Increases Stamina by 25 when consumed. Effect lasts for 60 minutes.
   - Blasted Boar Lung: 2/3
   - Scorpok Pincer: 0/2
   - Basilisk Brain: 0/1
 
-* [ ] The Basilisk's Bite
+* [x] The Basilisk's Bite
   - Rewards: 🍎 `Cerebral Cortex Compound` - Increases Intellect by 25 when consumed. Effect lasts for 60 minutes.
   - Basilisk Brain: 0/10
   - Vulture Gizzard: 1/2
 
-* [ ] Vulture's Vigor
+* [x] Vulture's Vigor
   - Rewards: 🍎 `Gizzard Gum` - Increases Spirit by 25 when consumed. Effect lasts for 60 minutes.
   - Vulture Gizzard: 1/10
   - Snickerfang Jowl: 0/2
 
 ### Badlands
- * [ ] Broken Alliances (Elite 50)
+ * [x] Broken Alliances (Elite 50)
    - 🍎 `Sign of the Earth`
 
 ### Orgrimmar
- * [ ] Betrayed (53)
+ * [x] Betrayed (53)
    - Location: Azshara
 
 ***
