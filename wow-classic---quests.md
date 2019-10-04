@@ -70,4 +70,6 @@ Rewards  Shadowforge Key, allowing you to progress further in BRD.
 ### Upper Blackrock Spire (55-60)
 ### Dire Maul (55-60)
 ### Scholomance (58-60)
+ * [ ] Barov Family Fortune
+ 
 ### Stratholme (58-60)
