@@ -47,4 +47,4 @@
   - Tainted Blood - Rank 3
 
 
-https://classic.wowhead.com/talent-calc/warlock/5502201012--055500500250015
+https://classic.wowhead.com/talent-calc/warlock/5502200012--055500500250015
