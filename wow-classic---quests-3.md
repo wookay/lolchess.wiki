@@ -5,6 +5,8 @@
 ### Western Plaguelands
  * [ ] Scarlet Diversions
    - 🍎 `Flame in a Bottle`, `Scourge Banner`
+ * [ ] A Matter of Time
+   - 🍎 `Temporal Displacer`
 
 ### Winterspring
  * [x] The Everlook Report
