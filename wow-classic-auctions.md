@@ -51,7 +51,7 @@
   - sold: 20 silver 90 copper, 21 silver 85 copper
 
 * Recipe: Brilliant Smallfish
-  - sold: 19 silver, 23 silver 75 copper
+  - sold: 19 silver, 23 silver 75 copper, 28 silver 50 copper
 
 * Recipe: Carrion Surprise
   - buy: 50 silver
