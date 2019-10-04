@@ -43,5 +43,8 @@
 * Felhunter
   - Devour Magic - Rank 4
   - Paranoia
-  - Spell Lock - Rank 1 []2
+  - Spell Lock - Rank 2
   - Tainted Blood - Rank 3
+
+
+https://classic.wowhead.com/talent-calc/warlock/-0340050152001-05052050225201
