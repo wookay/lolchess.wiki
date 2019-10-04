@@ -3,7 +3,7 @@
    - 🍎 `Empty Termite Jar`
 
 ### Western Plaguelands
- * [ ] Scarlet Diversions
+ * [x] Scarlet Diversions
    - 🍎 `Flame in a Bottle`, `Scourge Banner`
  * [ ] A Matter of Time
    - 🍎 `Temporal Displacer`
