@@ -1,6 +1,6 @@
 
 ### Maraudon (46-55)
-  * [ ] Shadowshard Fragments
+  * [x] Shadowshard Fragments
     - 🍎 Shadowshard Fragments: 1/10
     - Requires level 39, Shareable. Starts and ends with Uthel'nay (39, 86), located in Valley of Spirits, Orgrimmar.  Shadowshard Fragment drop from Shadowshard Rumbler and Shadowshard Smasher located on the Purple side outside of the instance.
 Rewards  Zealous Shadowshard Pendant or  Prodigious Shadowshard Pendant
