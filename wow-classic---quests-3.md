@@ -9,7 +9,9 @@
    - 🍎 `Temporal Displacer`
 
 ### Eastern Plaguelands
- * [ ] That's Asking A Lot
+ * [ ] When Smokey Sings, I Get Violent
+   - 🍎 `Smokey's Special Compound`
+ * [x] That's Asking A Lot
    - Thorium Bar: 0/2
    - Golden Rod: 0/1
    - Hi-Explosive Bomb: 0/8
