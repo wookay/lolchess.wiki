@@ -32,7 +32,7 @@
 * 🏅 Recipe: Monster Omelet 🤼‍♂️
   - buy: 1 gold 8 silver `Bloodvenom Post - Bale` 👝
   - sold: 1 gold 62 silver 59 copper, 3 gold 3 silver, 2 gold 65 silver
-  - sold at booty bay: 3 gold 19 silver 50 copper, 3 gold 62 silver 85 copper
+  - sold at booty bay: 3 gold 19 silver 50 copper, 3 gold 62 silver 85 copper, 2 gold 51 silver 50 copper
 
 * Recipe: Smoked Bear Meat
   - sold: 28 silver 86 copper
