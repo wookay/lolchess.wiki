@@ -2,6 +2,10 @@
  * [ ] A Plague Upon Thee
    - 🍎 `Empty Termite Jar`
 
+### Western Plaguelands
+ * [ ] Scarlet Diversions
+   - 🍎 `Flame in a Bottle`, `Scourge Banner`
+
 ### Winterspring
  * [x] The Everlook Report
    - 🍎 `Everlook Report`
