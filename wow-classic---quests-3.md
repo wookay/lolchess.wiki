@@ -3,10 +3,10 @@
    - 🍎 `Empty Termite Jar`
 
 ### Western Plaguelands
- * [x] Scarlet Diversions
-   - 🍎 `Flame in a Bottle`, `Scourge Banner`
  * [ ] A Matter of Time
    - 🍎 `Temporal Displacer`
+ * [x] Scarlet Diversions
+   - 🍎 `Flame in a Bottle`, `Scourge Banner`
 
 ### Eastern Plaguelands
  * [ ] When Smokey Sings, I Get Violent
@@ -18,12 +18,14 @@
    - Unstable Trigger: 0/8
 
 ### Winterspring
+ * [ ] Are We There, Yeti?
+   - 🍎 `Thick Yeti Fur`: 3/10
  * [x] The Everlook Report
    - 🍎 `Everlook Report`
- * Duke Nicholas Zverenhoff
+ * [x] Duke Nicholas Zverenhoff
    - 🍎 `Studies in Spirit Speaking`
- * Are We There, Yeti?
-   - 🍎 `Thick Yeti Fur`: 3/10
+
+***
 
 ### Searing Gorge
  * Restoring Fiery Flux Supplies via Kingsblood
@@ -40,8 +42,8 @@
    - Coal 1
 
 ### Burning Steppes
-  - [ ] Tablet of the Seven
-  - [ ] Broodling Essence
+  - ~~Tablet of the Seven~~
+  - ~~Broodling Essence~~
     - 🍎 `Draco-Incarcinatrix 900`
 
 ### Blasted Lands
@@ -68,8 +70,6 @@
 ### Orgrimmar
  * [x] Betrayed (53)
    - Location: Azshara
-
-***
 
 ### Felwood
  * [x] Well of Corruption
