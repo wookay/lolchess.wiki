@@ -7,7 +7,7 @@
 
 * 🏅 Recipe: Roasted Kodo Meat
   - buy: 2 silver 40 copper 👝
-  - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper, 28 silver 86 copper
+  - sold: 47 silver 86 copper, 57 silver 36 copper, 66 silver 86 copper, 28 silver 86 copper, 66 silver 86 copper
   - sold at booty bay: 3 silver 16 copper, 27 silver 30 copper, 86 silver 80 copper, 27 silver 30 copper
 
 * 🏅🏅 Recipe: Roast Raptor 🤼‍♂️
@@ -18,7 +18,7 @@
 
 * 🏅🏅 Recipe: Hot Wolf Ribs 🤼‍♂️
   - buy: 45 silver 👝
-  - sold: 1 gold 49 silver 94 copper, 1 gold 7 silver 19 copper
+  - sold: 1 gold 49 silver 94 copper, 1 gold 7 silver 19 copper, 1 gold 3 silver 39 copper
   - sold at booty bay: 1 gold 22 silver 44 copper, 97 silver 58 copper, 89 silver 8 copper
 
 * 🏅🏅 Recipe: Curiously Tasty Omelet
@@ -27,7 +27,7 @@
 
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver 👝
-  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper, 37 silver 93 copper
+  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper, 37 silver 93 copper, 51 silver 94 copper
 
 * 🏅 Recipe: Monster Omelet 🤼‍♂️
   - buy: 1 gold 8 silver `Bloodvenom Post - Bale` 👝
