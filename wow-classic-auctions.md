@@ -2,7 +2,7 @@
 
 * 🏅🏅🏅 Recipe: Crispy Bat Wing 🤼‍♂️
   - buy: 25 copper 👝
-  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper, 19 silver, 23 silver 75 copper
+  - sold: 28 silver 50 copper, 38 silver, 95 silver, 33 silver 25 copper, 76 silver, 52 silver 25 copper, 19 silver, 23 silver 75 copper, 47 silver 50 copper
   - sold at booty bay: 85 silver 12 copper, 76 silver 62 copper, 85 silver 12 copper, 42 silver 62 copper, 51 silver 12 copper, 85 silver 12 copper, 93 silver 62 copper
 
 * 🏅 Recipe: Roasted Kodo Meat
@@ -23,7 +23,7 @@
 
 * 🏅🏅 Recipe: Curiously Tasty Omelet
   - buy: 16 silver 👝
-  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper, 78 silver 40 copper, 87 silver 90 copper, 64 silver 15 copper, 78 silver 40 copper, 87 silver 90 copper, 51 silver 80 copper
+  - sold: 29 silver 30 copper, 26 silver 15 copper, 34 silver 5 copper, 30 silver 90 copper, 78 silver 40 copper, 87 silver 90 copper, 64 silver 15 copper, 78 silver 40 copper, 87 silver 90 copper, 51 silver 80 copper, 40 silver 40 copper
 
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver 👝
