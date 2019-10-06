@@ -27,7 +27,7 @@
 
 * 🏅 Recipe: Jungle Stew
   - buy: 30 silver 👝
-  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper, 37 silver 93 copper, 51 silver 94 copper
+  - sold: 39 silver 48 copper, 48 silver 98 copper, 58 silver 48 copper, (-) 17 silver 32 copper, 37 silver 93 copper, 51 silver 94 copper, 89 silver 94 copper
 
 * 🏅 Recipe: Monster Omelet 🤼‍♂️
   - buy: 1 gold 8 silver `Bloodvenom Post - Bale` 👝
