@@ -48,7 +48,7 @@
   - sold: 33 silver 64 copper
 
 * Recipe: Slitherskin Mackerel 🤼‍♂️
-  - sold: 20 silver 90 copper, 21 silver 85 copper
+  - sold: 20 silver 90 copper, 21 silver 85 copper, 14 silver 25 copper
 
 * Recipe: Brilliant Smallfish
   - sold: 19 silver, 23 silver 75 copper, 28 silver 50 copper
